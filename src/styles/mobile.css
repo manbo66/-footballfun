@@ -1,0 +1,105 @@
+/* Keep native overflow available for unusually large text. */
+.wrap, main, section, .week, .bar { min-width: 0; }
+.wrap { width: 100%; }
+.table-wrap { width: 100%; max-width: 100%; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; touch-action: pan-x pan-y; scrollbar-width: thin; scrollbar-color: #95bbaa #edf3f0; }
+.table-wrap::-webkit-scrollbar, .tabs::-webkit-scrollbar, .days::-webkit-scrollbar { display: block; height: 6px; }
+.table-wrap::-webkit-scrollbar-thumb, .tabs::-webkit-scrollbar-thumb, .days::-webkit-scrollbar-thumb { background: #95bbaa; border-radius: 99px; }
+.table-wrap::-webkit-scrollbar-track { background: #edf3f0; }
+.table-wrap:focus-visible { outline: 3px solid #0b926b; outline-offset: 3px; }
+#standingsBody table, .player-table { min-width: 0; }
+.col-wdl, .col-gd { display: table-cell; }
+.tabs, .days { min-width: 0; max-width: 100%; -webkit-overflow-scrolling: touch; touch-action: pan-x pan-y; overscroll-behavior-x: contain; scrollbar-width: thin; }
+.tab, .day { touch-action: manipulation; }
+.table-note { color: var(--muted); font-size: 11px; margin: 10px 3px; }
+.player-cell { min-width: 210px; }
+.player-name { white-space: normal; }
+.player-avatar { border-radius: 50%; }
+.player-avatar img { object-fit: cover; object-position: center 25%; }
+.more-players { display: block; margin: 14px auto; }
+#standingsBody th:first-child, #standingsBody td:first-child, .player-table th:first-child, .player-table td:first-child { position: sticky; left: 0; z-index: 1; background: var(--card); }
+#standingsBody th:first-child, .player-table th:first-child { background: #f8fbf9; z-index: 2; }
+@media(max-width:520px) {
+  .top { gap: 10px; flex-wrap: wrap; }
+  .brand { min-width: 0; }
+  .brand p { font-size: 11px; }
+  .season-pill { margin-left: auto; }
+  .bar { flex-wrap: wrap; gap: 8px; }
+  .seg { flex: 1; }
+  .seg button { flex: 1; padding: 8px 10px; }
+  .bar > .btn { flex-shrink: 0; padding: 8px 12px; }
+  .week-nav { padding: 8px; gap: 4px; }
+  .week-nav .btn { padding: 7px 9px; }
+  .days { padding-bottom: 7px; }
+  .match { padding: 12px 10px; }
+  .mline { min-width: 0; gap: 5px; }
+  .side { gap: 5px; }
+  .side .tname { white-space: normal; overflow: visible; overflow-wrap: anywhere; line-height: 1.4; font-size: 12px; }
+  .side .badge { width: 24px; height: 24px; flex-basis: 24px; }
+  .scorebox { flex-basis: 48px; }
+  .tform { flex-wrap: wrap; justify-content: flex-start; gap: 2px; }
+  .meta { line-height: 1.8; overflow-wrap: anywhere; }
+  .foot { line-height: 1.8; }
+}
+
+/* Size the columns to the viewport. The name takes the remaining space. */
+@media (max-width: 768px) {
+  .wrap { padding-inline: clamp(6px, 2.2vw, 14px); }
+  .tabs, .days { display: grid; gap: clamp(2px, .8vw, 6px); }
+  .tabs { grid-template-columns: repeat(6, minmax(0, 1fr)); padding: 4px; }
+  .tab-divider { display: none; }
+  .tab { min-width: 0; padding: 9px 0; font-size: clamp(13px, 3.6vw, 14px); }
+  .days { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .day { min-width: 0; padding: 7px 0; }
+  .day span, .day em { font-size: clamp(10px, 3.1vw, 12px); }
+  .seg button { padding-inline: 5px; }
+  .legend-title { width: auto; }
+  .legend-item { padding-inline: 7px; }
+  .player-filters { gap: 6px; }
+  .player-filter { flex: 1; padding: 9px 1px; font-size: 13px; }
+  .match { grid-template-columns: minmax(0, 1fr); gap: 5px; }
+  .when { display: flex; gap: 8px; }
+  .side .tname, .team .tname, .player-cell > span:last-child {
+    min-width: 0; overflow: visible; white-space: normal; overflow-wrap: anywhere;
+    line-height: 1.4;
+  }
+  .tform { flex-wrap: wrap; }
+  .table-wrap table { table-layout: fixed; width: 100%; }
+  .table-wrap th, .table-wrap td { padding: 9px 0; white-space: normal; overflow-wrap: anywhere; }
+  .table-wrap th { font-size: clamp(11px, 3.2vw, 12px); }
+  .table-wrap td { font-size: clamp(12px, 3.4vw, 14px); }
+  .table-wrap th:first-child { width: clamp(29px, 9vw, 48px); }
+  .table-wrap th:nth-child(2) { text-align: left; padding-left: 6px; }
+  #standingsBody th:first-child, #standingsBody td:first-child,
+  .player-table th:first-child, .player-table td:first-child { position: static; background: transparent; }
+  #standingsBody th:first-child, .player-table th:first-child { background: #f8fbf9; }
+  #standingsBody th:nth-child(n+3):nth-child(-n+6) { width: clamp(19px, 6.1vw, 47px); }
+  #standingsBody th:nth-child(7) { width: clamp(46px, 13vw, 86px); }
+  #standingsBody th:nth-child(8) { width: clamp(27px, 8vw, 56px); }
+  #standingsBody th:last-child { width: clamp(29px, 9vw, 60px); }
+  .rank { gap: 3px; vertical-align: middle; }
+  .rank i { width: 3px; height: 18px; }
+  .team { min-width: 0; gap: clamp(3px, 1.2vw, 8px); font-weight: 600; }
+  .team .badge { width: clamp(20px, 6vw, 28px); height: clamp(20px, 6vw, 28px); flex-basis: auto; }
+  .pts, .player-table th:last-child, .player-table td:last-child { color: var(--accent); font-weight: 800; }
+  /* Team is already printed below each player's name. */
+  .player-table th:nth-child(3), .player-table .player-team-cell { display: none; }
+  .player-table th:nth-child(2)::after { content: ' / 球队'; }
+  .player-table th:nth-child(n+4):not(:last-child) { width: clamp(30px, 9vw, 64px); color: var(--muted); }
+  .player-table td:nth-child(4):not(:last-child) { color: var(--text); font-weight: 700; }
+  .player-table th:last-child { width: clamp(46px, 14vw, 86px); }
+  .player-table th:nth-child(4):last-child { width: clamp(56px, 18vw, 96px); }
+  .player-cell { min-width: 0; gap: clamp(5px, 1.8vw, 10px); padding-right: 3px; }
+  .player-avatar { width: clamp(32px, 9vw, 42px); height: clamp(32px, 9vw, 42px); flex-basis: auto; }
+  .player-name { font-size: clamp(13px, 3.6vw, 14px); }
+  .player-team { font-size: clamp(11px, 3.1vw, 12px); }
+}
+@media (max-width: 359px) {
+  .brand { gap: 6px; }
+  .ball { width: 32px; height: 32px; flex-basis: 32px; }
+  .ball::after { width: 14px; height: 14px; left: 9px; top: 7px; }
+  .season-pill { padding-inline: 6px; }
+  .legend { gap: 4px; }
+  .legend-item { padding-inline: 6px; }
+  .day b { font-size: 12px; }
+  .week-nav .range { font-size: 12px; }
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b6b43">
+<title>足球资讯</title>
+<style>
+/* @styles */
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <span class="ball" aria-hidden="true"></span>
+      <div class="brand-copy">
+        <span class="eyebrow">FOOTBALL HUB</span>
+        <h1>足球资讯</h1>
+        <p>五大联赛 · 欧冠 · 赛程实时更新</p>
+      </div>
+    </div>
+    <span id="seasonLabel" class="season-pill" aria-label="当前赛季">当前赛季</span>
+  </header>
+
+  <nav id="leagueTabs" class="tabs" role="tablist" aria-label="联赛"></nav>
+
+  <div class="bar">
+    <div class="seg" role="tablist" aria-label="视图">
+      <button id="tabStandings" type="button" role="tab" aria-selected="true">积分榜</button>
+            <button id="tabPlayers" type="button" role="tab" aria-selected="false">球员榜</button>
+      <button id="tabMatches" type="button" role="tab" aria-selected="false">赛程</button>
+    </div>
+    <button id="refresh" class="btn" type="button">刷新</button>
+  </div>
+
+  <main>
+    <section id="standingsView" role="tabpanel" aria-labelledby="tabStandings">
+      <p id="standingsMeta" class="meta"></p>
+      <div id="standingsLegend" class="legend"></div>
+      <div id="standingsBody"></div>
+    </section>
+    <section id="playersView" role="tabpanel" aria-labelledby="tabPlayers" hidden>
+      <div id="playerFilters" class="player-filters" role="tablist" aria-label="球员榜分类">
+        <button class="player-filter" type="button" role="tab" data-player-category="goals" aria-selected="true">射手榜</button>
+        <button class="player-filter" type="button" role="tab" data-player-category="assists" aria-selected="false">助攻榜</button>
+        <button class="player-filter" type="button" role="tab" data-player-category="rating" aria-selected="false">评分榜</button>
+      </div>
+      <p id="playersMeta" class="meta"></p>
+      <div id="playersBody"></div>
+    </section>
+    <section id="matchesView" role="tabpanel" aria-labelledby="tabMatches" hidden>
+      <div class="week">
+        <div class="week-nav">
+          <button id="prevWeek" class="btn" type="button">上一周</button>
+          <span id="weekRange" class="range"></span>
+          <button id="nextWeek" class="btn" type="button">下一周</button>
+        </div>
+        <div id="dayStrip" class="days" role="tablist" aria-label="日期"></div>
+      </div>
+      <p class="meta"><button id="todayBtn" class="btn" type="button">回到今天</button> <span id="matchesMeta"></span></p>
+      <div id="matchesBody"></div>
+    </section>
+  </main>
+
+  <footer class="foot">足球资讯 · 比赛时间按设备本地时区显示 · 分区为示意，资格以赛事官方公告为准</footer>
+  <button id="themeToggle" type="button" role="switch" aria-checked="false">
+    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20.8 14.4A9.1 9.1 0 0 1 9.6 3.2a9.1 9.1 0 1 0 11.2 11.2Z"/></svg>
+    深色模式<span class="theme-track" aria-hidden="true"></span>
+  </button>
+</div>
+
+<script>
+(function () {
+  'use strict';
+/* @scripts */
+})();
+</script>
+</body>
+</html>

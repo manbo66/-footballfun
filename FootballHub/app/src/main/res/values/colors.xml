@@ -1,0 +1,5 @@
+<resources>
+    <color name="icon_background">#FBFCF9</color>
+    <color name="screen_light">#F4F7F5</color>
+    <color name="screen_dark">#0D1716</color>
+</resources>

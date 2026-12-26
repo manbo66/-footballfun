@@ -1,0 +1,3350 @@
+{
+  "season": "2026",
+  "players": {
+    "goals": {
+      "players": [
+        {
+          "id": "zb:48285",
+          "name": "拉菲尼亚",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911054945_9747.png?v=1.0",
+          "sourceRank": 1,
+          "goals": 24,
+          "apps": null,
+          "assists": 5,
+          "rating": 8.16
+        },
+        {
+          "id": "zb:9932",
+          "name": "姆巴佩",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011333_4103.png?v=1.0",
+          "sourceRank": 2,
+          "goals": 17,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.89
+        },
+        {
+          "id": "zb:671914",
+          "name": "萨比里",
+          "team": "桑坦德竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930114108_8481.png?v=1.0",
+          "sourceRank": 3,
+          "goals": 13,
+          "apps": null
+        },
+        {
+          "id": "zb:526084",
+          "name": "亚马尔",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260914045003_9008.png?v=1.0",
+          "sourceRank": 4,
+          "goals": 12,
+          "apps": null,
+          "assists": 11,
+          "rating": 8.41
+        },
+        {
+          "id": "zb:303711",
+          "name": "费尔明",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911054904_2037.png?v=1.0",
+          "sourceRank": 5,
+          "goals": 10,
+          "apps": null,
+          "assists": 6,
+          "rating": 7.59
+        },
+        {
+          "id": "zb:8214",
+          "name": "布迪米尔",
+          "team": "奥萨苏纳",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007124811_3306.png?v=1.0",
+          "sourceRank": 6,
+          "goals": 10,
+          "apps": null,
+          "rating": 7.13
+        },
+        {
+          "id": "zb:233568",
+          "name": "罗伯托·费尔南德斯",
+          "team": "西班牙人",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007135914_2178.png?v=1.0",
+          "sourceRank": 7,
+          "goals": 9,
+          "apps": null
+        },
+        {
+          "id": "zb:526297",
+          "name": "尼诺",
+          "team": "马拉加",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930110746_8599.png?v=1.0",
+          "sourceRank": 8,
+          "goals": 9,
+          "apps": null,
+          "rating": 7.14
+        },
+        {
+          "id": "zb:4739",
+          "name": "博耶",
+          "team": "阿拉维斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003142352_3739.png?v=1.0",
+          "sourceRank": 9,
+          "goals": 8,
+          "apps": null
+        },
+        {
+          "id": "zb:191246",
+          "name": "米卡乌塔泽",
+          "team": "比利亚雷亚尔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250902005325_758.png?v=1.0",
+          "sourceRank": 10,
+          "goals": 8,
+          "apps": null
+        },
+        {
+          "id": "zb:95915",
+          "name": "格里马尔多",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260817151806_5279.png?v=1.0",
+          "sourceRank": 11,
+          "goals": 8,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.16
+        },
+        {
+          "id": "zb:3480",
+          "name": "奥巴梅扬",
+          "team": "拉科鲁尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930132824_4094.png?v=1.0",
+          "sourceRank": 12,
+          "goals": 7,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.23
+        },
+        {
+          "id": "zb:91724",
+          "name": "巴埃纳",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055407_6353.png?v=1.0",
+          "sourceRank": 13,
+          "goals": 7,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.16
+        },
+        {
+          "id": "zb:148571",
+          "name": "卡梅洛",
+          "team": "巴列卡诺",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907174848_7305.png?v=1.0",
+          "sourceRank": 14,
+          "goals": 7,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.13
+        },
+        {
+          "id": "zb:153616",
+          "name": "贝林厄姆",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011306_7437.png?v=1.0",
+          "sourceRank": 15,
+          "goals": 6,
+          "apps": null,
+          "assists": 6,
+          "rating": 7.7
+        },
+        {
+          "id": "zb:155081",
+          "name": "卢卡·苏契奇",
+          "team": "皇家社会",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007143117_9894.png?v=1.0",
+          "sourceRank": 16,
+          "goals": 6,
+          "apps": null,
+          "rating": 7.13
+        },
+        {
+          "id": "zb:150862",
+          "name": "尼诺",
+          "team": "埃尔切",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20220317031425_3573.png?v=1.0",
+          "sourceRank": 17,
+          "goals": 6,
+          "apps": null
+        },
+        {
+          "id": "zb:4741",
+          "name": "贝伦格尔",
+          "team": "毕尔巴鄂竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907190734_5756.png?v=1.0",
+          "sourceRank": 18,
+          "goals": 6,
+          "apps": null,
+          "assists": 5,
+          "rating": 7.14
+        },
+        {
+          "id": "zb:126302",
+          "name": "托尼·马丁内斯",
+          "team": "阿拉维斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003142327_6435.png?v=1.0",
+          "sourceRank": 19,
+          "goals": 6,
+          "apps": null
+        },
+        {
+          "id": "zb:855",
+          "name": "热苏斯",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911054929_367.png?v=1.0",
+          "sourceRank": 20,
+          "goals": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:58255",
+          "name": "德弗鲁托斯",
+          "team": "巴列卡诺",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907175054_6478.png?v=1.0",
+          "sourceRank": 21,
+          "goals": 5,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:94982",
+          "name": "戴维",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055433_1563.png?v=1.0",
+          "sourceRank": 22,
+          "goals": 5,
+          "apps": null,
+          "assists": 4
+        },
+        {
+          "id": "zb:196842",
+          "name": "朱利亚诺·西蒙尼",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055504_2194.png?v=1.0",
+          "sourceRank": 23,
+          "goals": 5,
+          "apps": null,
+          "assists": 3
+        },
+        {
+          "id": "zb:198469",
+          "name": "布鲁格",
+          "team": "莱万特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250816174338_6925.png?v=1.0",
+          "sourceRank": 24,
+          "goals": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:216010",
+          "name": "I·罗梅罗",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003113338_2478.png?v=1.0",
+          "sourceRank": 25,
+          "goals": 5,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:232748",
+          "name": "阿布德",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215440_2897.png?v=1.0",
+          "sourceRank": 26,
+          "goals": 5,
+          "apps": null,
+          "rating": 7.19
+        },
+        {
+          "id": "zb:233021",
+          "name": "居莱尔",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011457_649.png?v=1.0",
+          "sourceRank": 27,
+          "goals": 5,
+          "apps": null,
+          "assists": 8,
+          "rating": 7.99
+        },
+        {
+          "id": "zb:3200",
+          "name": "马里亚诺",
+          "team": "阿拉维斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003142314_7949.png?v=1.0",
+          "sourceRank": 28,
+          "goals": 4,
+          "apps": null,
+          "assists": 5
+        },
+        {
+          "id": "zb:55268",
+          "name": "阿尔瓦罗·加西亚",
+          "team": "巴列卡诺",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907175043_4017.png?v=1.0",
+          "sourceRank": 29,
+          "goals": 4,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:88562",
+          "name": "巴尔加斯",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003112829_6726.png?v=1.0",
+          "sourceRank": 30,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:156541",
+          "name": "尼科",
+          "team": "毕尔巴鄂竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907190810_233.png?v=1.0",
+          "sourceRank": 31,
+          "goals": 4,
+          "apps": null,
+          "rating": 7.14
+        },
+        {
+          "id": "zb:216013",
+          "name": "伊万·罗梅罗",
+          "team": "莱万特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250816174242_1795.png?v=1.0",
+          "sourceRank": 32,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:311491",
+          "name": "奥斯卡松",
+          "team": "皇家社会",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007142843_3904.png?v=1.0",
+          "sourceRank": 33,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:671174",
+          "name": "巴勃罗·加西亚",
+          "team": "桑坦德竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930114048_4970.png?v=1.0",
+          "sourceRank": 34,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:693860",
+          "name": "埃斯皮",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011517_5994.png?v=1.0",
+          "sourceRank": 35,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:2294",
+          "name": "伊斯科",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215701_5677.png?v=1.0",
+          "sourceRank": 36,
+          "goals": 4,
+          "apps": null,
+          "rating": 7.35
+        },
+        {
+          "id": "zb:8590",
+          "name": "奥亚萨瓦尔",
+          "team": "皇家社会",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007142851_2428.png?v=1.0",
+          "sourceRank": 37,
+          "goals": 4,
+          "apps": null,
+          "assists": 5
+        },
+        {
+          "id": "zb:113674",
+          "name": "帕普·盖耶",
+          "team": "比利亚雷亚尔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250821210803_907.png?v=1.0",
+          "sourceRank": 38,
+          "goals": 4,
+          "apps": null,
+          "rating": 7.39
+        },
+        {
+          "id": "zb:3494",
+          "name": "巴尔特拉",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215205_2013.png?v=1.0",
+          "sourceRank": 39,
+          "goals": 3,
+          "apps": null,
+          "rating": 7.23
+        },
+        {
+          "id": "zb:4899",
+          "name": "伊尼亚基",
+          "team": "毕尔巴鄂竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907190757_9426.png?v=1.0",
+          "sourceRank": 40,
+          "goals": 3,
+          "apps": null,
+          "assists": 4
+        },
+        {
+          "id": "zb:8544",
+          "name": "格德斯",
+          "team": "皇家社会",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007142903_6459.png?v=1.0",
+          "sourceRank": 41,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:9975",
+          "name": "尼古拉·佩佩",
+          "team": "比利亚雷亚尔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250821210814_3075.png?v=1.0",
+          "sourceRank": 42,
+          "goals": 3,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:54719",
+          "name": "维尼修斯",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260819014020_7967.png?v=1.0",
+          "sourceRank": 43,
+          "goals": 3,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.26
+        },
+        {
+          "id": "zb:54965",
+          "name": "库乔",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215428_3182.png?v=1.0",
+          "sourceRank": 44,
+          "goals": 3,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:55226",
+          "name": "尤索夫·福法纳",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003112905_7102.png?v=1.0",
+          "sourceRank": 45,
+          "goals": 3,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.12
+        },
+        {
+          "id": "zb:61620",
+          "name": "李刚仁",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055348_2065.png?v=1.0",
+          "sourceRank": 46,
+          "goals": 3,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.13
+        },
+        {
+          "id": "zb:66861",
+          "name": "丹朱马",
+          "team": "瓦伦西亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261108031907_8259.png?v=1.0",
+          "sourceRank": 47,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:67603",
+          "name": "桑塞特",
+          "team": "毕尔巴鄂竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907190749_8288.png?v=1.0",
+          "sourceRank": 48,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:70681",
+          "name": "纳瓦罗",
+          "team": "毕尔巴鄂竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907191100_3446.png?v=1.0",
+          "sourceRank": 49,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:81598",
+          "name": "戈登",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260819015501_7840.png?v=1.0",
+          "sourceRank": 50,
+          "goals": 3,
+          "apps": null,
+          "assists": 5,
+          "rating": 7.15
+        },
+        {
+          "id": "zb:91017",
+          "name": "尤特格拉",
+          "team": "塞尔塔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003131744_1129.png?v=1.0",
+          "sourceRank": 51,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:96493",
+          "name": "萨迪克",
+          "team": "瓦伦西亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261108031923_8777.png?v=1.0",
+          "sourceRank": 52,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:110169",
+          "name": "阿德耶米",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823012039_3882.png?v=1.0",
+          "sourceRank": 53,
+          "goals": 3,
+          "apps": null,
+          "assists": 4
+        },
+        {
+          "id": "zb:136585",
+          "name": "里克尔梅",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215556_6684.png?v=1.0",
+          "sourceRank": 54,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:150087",
+          "name": "萨特里亚诺",
+          "team": "赫塔费",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250123015220_3391.png?v=1.0",
+          "sourceRank": 55,
+          "goals": 3,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:152854",
+          "name": "菲利克斯·科雷亚",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003113412_872.png?v=1.0",
+          "sourceRank": 56,
+          "goals": 3,
+          "apps": null,
+          "assists": 3
+        },
+        {
+          "id": "zb:219612",
+          "name": "拉特科夫",
+          "team": "莱万特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20240530165254_8426.png?v=1.0",
+          "sourceRank": 57,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:307015",
+          "name": "巴勃罗·杜兰",
+          "team": "塞尔塔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003131803_1663.png?v=1.0",
+          "sourceRank": 58,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:307484",
+          "name": "卡洛斯·罗梅罗",
+          "team": "比利亚雷亚尔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250829223234_1827.png?v=1.0",
+          "sourceRank": 59,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:715337",
+          "name": "比尔·恩松戈",
+          "team": "拉科鲁尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930134119_3758.png?v=1.0",
+          "sourceRank": 60,
+          "goals": 3,
+          "apps": null
+        }
+      ],
+      "category": "goals",
+      "ok": true,
+      "leagueId": "esp.1",
+      "leagueName": "西甲",
+      "season": "2026",
+      "seasonLabel": "2026-27",
+      "source": "直播吧",
+      "updatedAt": "2026-12-24T14:15:18.964Z"
+    },
+    "assists": {
+      "players": [
+        {
+          "id": "zb:526084",
+          "name": "亚马尔",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260914045003_9008.png?v=1.0",
+          "sourceRank": 4,
+          "goals": 12,
+          "apps": null,
+          "assists": 11,
+          "rating": 8.41
+        },
+        {
+          "id": "zb:233021",
+          "name": "居莱尔",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011457_649.png?v=1.0",
+          "sourceRank": 27,
+          "goals": 5,
+          "apps": null,
+          "assists": 8,
+          "rating": 7.99
+        },
+        {
+          "id": "zb:196892",
+          "name": "莫莱罗",
+          "team": "比利亚雷亚尔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250821210822_7802.png?v=1.0",
+          "sourceRank": 3,
+          "assists": 7,
+          "apps": null
+        },
+        {
+          "id": "zb:540259",
+          "name": "哈维尔·埃尔南德斯",
+          "team": "西班牙人",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007140305_281.png?v=1.0",
+          "sourceRank": 4,
+          "assists": 7,
+          "apps": null
+        },
+        {
+          "id": "zb:303711",
+          "name": "费尔明",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911054904_2037.png?v=1.0",
+          "sourceRank": 5,
+          "goals": 10,
+          "apps": null,
+          "assists": 6,
+          "rating": 7.59
+        },
+        {
+          "id": "zb:782265",
+          "name": "安赫尔·佩雷斯",
+          "team": "阿拉维斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003135902_7356.png?v=1.0",
+          "sourceRank": 5,
+          "assists": 6,
+          "apps": null,
+          "rating": 7.31
+        },
+        {
+          "id": "zb:100662",
+          "name": "阿尔瓦雷斯",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055458_5886.png?v=1.0",
+          "sourceRank": 7,
+          "assists": 6,
+          "apps": null
+        },
+        {
+          "id": "zb:153616",
+          "name": "贝林厄姆",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011306_7437.png?v=1.0",
+          "sourceRank": 15,
+          "goals": 6,
+          "apps": null,
+          "assists": 6,
+          "rating": 7.7
+        },
+        {
+          "id": "zb:48285",
+          "name": "拉菲尼亚",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911054945_9747.png?v=1.0",
+          "sourceRank": 1,
+          "goals": 24,
+          "apps": null,
+          "assists": 5,
+          "rating": 8.16
+        },
+        {
+          "id": "zb:153564",
+          "name": "维森特",
+          "team": "桑坦德竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930113724_8033.png?v=1.0",
+          "sourceRank": 10,
+          "assists": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:265078",
+          "name": "格拉",
+          "team": "瓦伦西亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20241224002938_2837.png?v=1.0",
+          "sourceRank": 13,
+          "assists": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:4741",
+          "name": "贝伦格尔",
+          "team": "毕尔巴鄂竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907190734_5756.png?v=1.0",
+          "sourceRank": 18,
+          "goals": 6,
+          "apps": null,
+          "assists": 5,
+          "rating": 7.14
+        },
+        {
+          "id": "zb:3200",
+          "name": "马里亚诺",
+          "team": "阿拉维斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003142314_7949.png?v=1.0",
+          "sourceRank": 28,
+          "goals": 4,
+          "apps": null,
+          "assists": 5
+        },
+        {
+          "id": "zb:8590",
+          "name": "奥亚萨瓦尔",
+          "team": "皇家社会",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007142851_2428.png?v=1.0",
+          "sourceRank": 37,
+          "goals": 4,
+          "apps": null,
+          "assists": 5
+        },
+        {
+          "id": "zb:81598",
+          "name": "戈登",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260819015501_7840.png?v=1.0",
+          "sourceRank": 50,
+          "goals": 3,
+          "apps": null,
+          "assists": 5,
+          "rating": 7.15
+        },
+        {
+          "id": "zb:9932",
+          "name": "姆巴佩",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011333_4103.png?v=1.0",
+          "sourceRank": 2,
+          "goals": 17,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.89
+        },
+        {
+          "id": "zb:91724",
+          "name": "巴埃纳",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055407_6353.png?v=1.0",
+          "sourceRank": 13,
+          "goals": 7,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.16
+        },
+        {
+          "id": "zb:102363",
+          "name": "奥尔莫",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911201736_427.png?v=1.0",
+          "sourceRank": 20,
+          "assists": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:153565",
+          "name": "佩德里",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260914045058_6329.png?v=1.0",
+          "sourceRank": 21,
+          "assists": 4,
+          "apps": null,
+          "rating": 7.2
+        },
+        {
+          "id": "zb:94982",
+          "name": "戴维",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055433_1563.png?v=1.0",
+          "sourceRank": 22,
+          "goals": 5,
+          "apps": null,
+          "assists": 4
+        },
+        {
+          "id": "zb:4899",
+          "name": "伊尼亚基",
+          "team": "毕尔巴鄂竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907190757_9426.png?v=1.0",
+          "sourceRank": 40,
+          "goals": 3,
+          "apps": null,
+          "assists": 4
+        },
+        {
+          "id": "zb:110169",
+          "name": "阿德耶米",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823012039_3882.png?v=1.0",
+          "sourceRank": 53,
+          "goals": 3,
+          "apps": null,
+          "assists": 4
+        },
+        {
+          "id": "zb:196842",
+          "name": "朱利亚诺·西蒙尼",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055504_2194.png?v=1.0",
+          "sourceRank": 23,
+          "goals": 5,
+          "apps": null,
+          "assists": 3
+        },
+        {
+          "id": "zb:54380",
+          "name": "乌奈·洛佩斯",
+          "team": "巴列卡诺",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907174759_9068.png?v=1.0",
+          "sourceRank": 23,
+          "assists": 3,
+          "apps": null,
+          "rating": 7.14
+        },
+        {
+          "id": "zb:124882",
+          "name": "厄朱克",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003113403_7860.png?v=1.0",
+          "sourceRank": 24,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:2368",
+          "name": "阿约泽·佩雷斯",
+          "team": "比利亚雷亚尔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250821205902_6884.png?v=1.0",
+          "sourceRank": 25,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:126304",
+          "name": "莫伦特",
+          "team": "埃尔切",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250907223616_7395.png?v=1.0",
+          "sourceRank": 26,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:8423",
+          "name": "福纳尔斯",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215237_9367.png?v=1.0",
+          "sourceRank": 28,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:8545",
+          "name": "索莱尔",
+          "team": "皇家社会",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007143006_98.png?v=1.0",
+          "sourceRank": 29,
+          "assists": 3,
+          "apps": null,
+          "rating": 7.14
+        },
+        {
+          "id": "zb:790712",
+          "name": "乔布·奥岑",
+          "team": "皇家社会",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007142911_4315.png?v=1.0",
+          "sourceRank": 30,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:299281",
+          "name": "斯韦德贝里",
+          "team": "塞尔塔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003131825_950.png?v=1.0",
+          "sourceRank": 31,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:752966",
+          "name": "迪奥曼德",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260819013937_1378.png?v=1.0",
+          "sourceRank": 33,
+          "assists": 3,
+          "apps": null,
+          "rating": 7.48
+        },
+        {
+          "id": "zb:3189",
+          "name": "坎塞洛",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911054828_9320.png?v=1.0",
+          "sourceRank": 34,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:54719",
+          "name": "维尼修斯",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260819014020_7967.png?v=1.0",
+          "sourceRank": 43,
+          "goals": 3,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.26
+        },
+        {
+          "id": "zb:55226",
+          "name": "尤索夫·福法纳",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003112905_7102.png?v=1.0",
+          "sourceRank": 45,
+          "goals": 3,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.12
+        },
+        {
+          "id": "zb:152854",
+          "name": "菲利克斯·科雷亚",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003113412_872.png?v=1.0",
+          "sourceRank": 56,
+          "goals": 3,
+          "apps": null,
+          "assists": 3
+        },
+        {
+          "id": "zb:95915",
+          "name": "格里马尔多",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260817151806_5279.png?v=1.0",
+          "sourceRank": 11,
+          "goals": 8,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.16
+        },
+        {
+          "id": "zb:3480",
+          "name": "奥巴梅扬",
+          "team": "拉科鲁尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930132824_4094.png?v=1.0",
+          "sourceRank": 12,
+          "goals": 7,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.23
+        },
+        {
+          "id": "zb:148571",
+          "name": "卡梅洛",
+          "team": "巴列卡诺",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907174848_7305.png?v=1.0",
+          "sourceRank": 14,
+          "goals": 7,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.13
+        },
+        {
+          "id": "zb:58255",
+          "name": "德弗鲁托斯",
+          "team": "巴列卡诺",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907175054_6478.png?v=1.0",
+          "sourceRank": 21,
+          "goals": 5,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:216010",
+          "name": "I·罗梅罗",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003113338_2478.png?v=1.0",
+          "sourceRank": 25,
+          "goals": 5,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:55268",
+          "name": "阿尔瓦罗·加西亚",
+          "team": "巴列卡诺",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907175043_4017.png?v=1.0",
+          "sourceRank": 29,
+          "goals": 4,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:67462",
+          "name": "拉齐乌",
+          "team": "巴列卡诺",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907174613_418.png?v=1.0",
+          "sourceRank": 38,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:102795",
+          "name": "帕拉松",
+          "team": "巴列卡诺",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907174742_1459.png?v=1.0",
+          "sourceRank": 39,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:9975",
+          "name": "尼古拉·佩佩",
+          "team": "比利亚雷亚尔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250821210814_3075.png?v=1.0",
+          "sourceRank": 42,
+          "goals": 3,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:732983",
+          "name": "罗比·乌雷",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003113318_8223.png?v=1.0",
+          "sourceRank": 43,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:54965",
+          "name": "库乔",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215428_3182.png?v=1.0",
+          "sourceRank": 44,
+          "goals": 3,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:62109",
+          "name": "胡安·伊格莱西亚斯",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003112308_4888.png?v=1.0",
+          "sourceRank": 45,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:61620",
+          "name": "李刚仁",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055348_2065.png?v=1.0",
+          "sourceRank": 46,
+          "goals": 3,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.13
+        },
+        {
+          "id": "zb:170220",
+          "name": "阿克霍马奇",
+          "team": "比利亚雷亚尔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250821205426_3340.png?v=1.0",
+          "sourceRank": 47,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:196886",
+          "name": "卡尔多纳",
+          "team": "比利亚雷亚尔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250821211650_4178.png?v=1.0",
+          "sourceRank": 48,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:713033",
+          "name": "萨利纳斯",
+          "team": "桑坦德竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930112801_5197.png?v=1.0",
+          "sourceRank": 49,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:90904",
+          "name": "奥拉萨加斯蒂",
+          "team": "莱万特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250816173314_8947.png?v=1.0",
+          "sourceRank": 50,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:58245",
+          "name": "德拉富恩特",
+          "team": "莱万特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250816172732_3494.png?v=1.0",
+          "sourceRank": 51,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:61933",
+          "name": "路易斯·克鲁兹",
+          "team": "拉科鲁尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930133711_3639.png?v=1.0",
+          "sourceRank": 52,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:196840",
+          "name": "马里奥·索里亚诺",
+          "team": "拉科鲁尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930134029_8620.png?v=1.0",
+          "sourceRank": 53,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:150087",
+          "name": "萨特里亚诺",
+          "team": "赫塔费",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250123015220_3391.png?v=1.0",
+          "sourceRank": 55,
+          "goals": 3,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:224860",
+          "name": "塞佩达",
+          "team": "埃尔切",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250606083238_624.png?v=1.0",
+          "sourceRank": 55,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:54525",
+          "name": "汉茨科",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055447_7966.png?v=1.0",
+          "sourceRank": 56,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:1750",
+          "name": "贝莱林",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215131_28.png?v=1.0",
+          "sourceRank": 59,
+          "assists": 2,
+          "apps": null
+        }
+      ],
+      "category": "assists",
+      "ok": true,
+      "leagueId": "esp.1",
+      "leagueName": "西甲",
+      "season": "2026",
+      "seasonLabel": "2026-27",
+      "source": "直播吧",
+      "updatedAt": "2026-12-24T14:15:18.963Z"
+    },
+    "rating": {
+      "players": [
+        {
+          "id": "zb:526084",
+          "name": "亚马尔",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260914045003_9008.png?v=1.0",
+          "sourceRank": 4,
+          "goals": 12,
+          "apps": null,
+          "assists": 11,
+          "rating": 8.41
+        },
+        {
+          "id": "zb:48285",
+          "name": "拉菲尼亚",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911054945_9747.png?v=1.0",
+          "sourceRank": 1,
+          "goals": 24,
+          "apps": null,
+          "assists": 5,
+          "rating": 8.16
+        },
+        {
+          "id": "zb:233021",
+          "name": "居莱尔",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011457_649.png?v=1.0",
+          "sourceRank": 27,
+          "goals": 5,
+          "apps": null,
+          "assists": 8,
+          "rating": 7.99
+        },
+        {
+          "id": "zb:9932",
+          "name": "姆巴佩",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011333_4103.png?v=1.0",
+          "sourceRank": 2,
+          "goals": 17,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.89
+        },
+        {
+          "id": "zb:8425",
+          "name": "罗德里",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260914045222_3860.png?v=1.0",
+          "sourceRank": 5,
+          "rating": 7.81,
+          "apps": null,
+          "goals": 1,
+          "assists": 2
+        },
+        {
+          "id": "zb:154777",
+          "name": "福图尼诺",
+          "team": "西班牙人",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007135800_1899.png?v=1.0",
+          "sourceRank": 6,
+          "rating": 7.72,
+          "apps": null
+        },
+        {
+          "id": "zb:153616",
+          "name": "贝林厄姆",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011306_7437.png?v=1.0",
+          "sourceRank": 15,
+          "goals": 6,
+          "apps": null,
+          "assists": 6,
+          "rating": 7.7
+        },
+        {
+          "id": "zb:303711",
+          "name": "费尔明",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911054904_2037.png?v=1.0",
+          "sourceRank": 5,
+          "goals": 10,
+          "apps": null,
+          "assists": 6,
+          "rating": 7.59
+        },
+        {
+          "id": "zb:180186",
+          "name": "巴列斯",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215123_4451.png?v=1.0",
+          "sourceRank": 9,
+          "rating": 7.58,
+          "apps": null
+        },
+        {
+          "id": "zb:752966",
+          "name": "迪奥曼德",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260819013937_1378.png?v=1.0",
+          "sourceRank": 33,
+          "assists": 3,
+          "apps": null,
+          "rating": 7.48,
+          "goals": 3
+        },
+        {
+          "id": "zb:304573",
+          "name": "赫伊森",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011300_2398.png?v=1.0",
+          "sourceRank": 11,
+          "rating": 7.41,
+          "apps": null,
+          "goals": 1
+        },
+        {
+          "id": "zb:unknown:658%3AI%C3%B1igo%20Vicente",
+          "name": "Iñigo Vicente",
+          "team": "桑坦德竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/default-avatar.png?v=1.0",
+          "sourceRank": 12,
+          "rating": 7.39,
+          "apps": null
+        },
+        {
+          "id": "zb:113674",
+          "name": "帕普·盖耶",
+          "team": "比利亚雷亚尔",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250821210803_907.png?v=1.0",
+          "sourceRank": 38,
+          "goals": 4,
+          "apps": null,
+          "rating": 7.39,
+          "assists": 1
+        },
+        {
+          "id": "zb:526089",
+          "name": "库巴西",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911054849_3559.png?v=1.0",
+          "sourceRank": 14,
+          "rating": 7.38,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:2294",
+          "name": "伊斯科",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215701_5677.png?v=1.0",
+          "sourceRank": 36,
+          "goals": 4,
+          "apps": null,
+          "rating": 7.35,
+          "assists": 2
+        },
+        {
+          "id": "zb:782265",
+          "name": "安赫尔·佩雷斯",
+          "team": "阿拉维斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003135902_7356.png?v=1.0",
+          "sourceRank": 5,
+          "assists": 6,
+          "apps": null,
+          "rating": 7.31,
+          "goals": 2
+        },
+        {
+          "id": "zb:55084",
+          "name": "埃克斯波西托",
+          "team": "西班牙人",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007135904_47.png?v=1.0",
+          "sourceRank": 17,
+          "rating": 7.27,
+          "apps": null,
+          "goals": 1
+        },
+        {
+          "id": "zb:54719",
+          "name": "维尼修斯",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260819014020_7967.png?v=1.0",
+          "sourceRank": 43,
+          "goals": 3,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.26
+        },
+        {
+          "id": "zb:156538",
+          "name": "艾托·帕雷德斯",
+          "team": "毕尔巴鄂竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907190517_4551.png?v=1.0",
+          "sourceRank": 19,
+          "rating": 7.25,
+          "apps": null,
+          "goals": 2
+        },
+        {
+          "id": "zb:157882",
+          "name": "希拉利",
+          "team": "西班牙人",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007140225_1751.png?v=1.0",
+          "sourceRank": 20,
+          "rating": 7.24,
+          "apps": null,
+          "assists": 1
+        },
+        {
+          "id": "zb:3480",
+          "name": "奥巴梅扬",
+          "team": "拉科鲁尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930132824_4094.png?v=1.0",
+          "sourceRank": 12,
+          "goals": 7,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.23
+        },
+        {
+          "id": "zb:3494",
+          "name": "巴尔特拉",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215205_2013.png?v=1.0",
+          "sourceRank": 39,
+          "goals": 3,
+          "apps": null,
+          "rating": 7.23
+        },
+        {
+          "id": "zb:153565",
+          "name": "佩德里",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260914045058_6329.png?v=1.0",
+          "sourceRank": 21,
+          "assists": 4,
+          "apps": null,
+          "rating": 7.2,
+          "goals": 1
+        },
+        {
+          "id": "zb:307992",
+          "name": "塞拉斯",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003112328_8103.png?v=1.0",
+          "sourceRank": 24,
+          "rating": 7.19,
+          "apps": null,
+          "goals": 2,
+          "assists": 1
+        },
+        {
+          "id": "zb:86",
+          "name": "科克",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055343_8962.png?v=1.0",
+          "sourceRank": 25,
+          "rating": 7.19,
+          "apps": null
+        },
+        {
+          "id": "zb:232748",
+          "name": "阿布德",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215440_2897.png?v=1.0",
+          "sourceRank": 26,
+          "goals": 5,
+          "apps": null,
+          "rating": 7.19
+        },
+        {
+          "id": "zb:89071",
+          "name": "阿古梅",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003112802_7616.png?v=1.0",
+          "sourceRank": 27,
+          "rating": 7.17,
+          "apps": null,
+          "assists": 1
+        },
+        {
+          "id": "zb:95915",
+          "name": "格里马尔多",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260817151806_5279.png?v=1.0",
+          "sourceRank": 11,
+          "goals": 8,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.16
+        },
+        {
+          "id": "zb:91724",
+          "name": "巴埃纳",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055407_6353.png?v=1.0",
+          "sourceRank": 13,
+          "goals": 7,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.16
+        },
+        {
+          "id": "zb:8839",
+          "name": "科纳特",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011503_5497.png?v=1.0",
+          "sourceRank": 30,
+          "rating": 7.16,
+          "apps": null
+        },
+        {
+          "id": "zb:101506",
+          "name": "苏亚佐",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003112425_5642.png?v=1.0",
+          "sourceRank": 31,
+          "rating": 7.16,
+          "apps": null,
+          "goals": 1
+        },
+        {
+          "id": "zb:4825",
+          "name": "巴尔韦德",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011319_1682.png?v=1.0",
+          "sourceRank": 32,
+          "rating": 7.15,
+          "apps": null,
+          "goals": 1,
+          "assists": 2
+        },
+        {
+          "id": "zb:2077",
+          "name": "库尔图瓦",
+          "team": "皇家马德里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260823011241_4046.png?v=1.0",
+          "sourceRank": 33,
+          "rating": 7.15,
+          "apps": null
+        },
+        {
+          "id": "zb:81598",
+          "name": "戈登",
+          "team": "巴塞罗那",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260819015501_7840.png?v=1.0",
+          "sourceRank": 50,
+          "goals": 3,
+          "apps": null,
+          "assists": 5,
+          "rating": 7.15
+        },
+        {
+          "id": "zb:526297",
+          "name": "尼诺",
+          "team": "马拉加",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930110746_8599.png?v=1.0",
+          "sourceRank": 8,
+          "goals": 9,
+          "apps": null,
+          "rating": 7.14,
+          "assists": 1
+        },
+        {
+          "id": "zb:4741",
+          "name": "贝伦格尔",
+          "team": "毕尔巴鄂竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907190734_5756.png?v=1.0",
+          "sourceRank": 18,
+          "goals": 6,
+          "apps": null,
+          "assists": 5,
+          "rating": 7.14
+        },
+        {
+          "id": "zb:54380",
+          "name": "乌奈·洛佩斯",
+          "team": "巴列卡诺",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907174759_9068.png?v=1.0",
+          "sourceRank": 23,
+          "assists": 3,
+          "apps": null,
+          "rating": 7.14,
+          "goals": 1
+        },
+        {
+          "id": "zb:8545",
+          "name": "索莱尔",
+          "team": "皇家社会",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007143006_98.png?v=1.0",
+          "sourceRank": 29,
+          "assists": 3,
+          "apps": null,
+          "rating": 7.14,
+          "goals": 2
+        },
+        {
+          "id": "zb:156541",
+          "name": "尼科",
+          "team": "毕尔巴鄂竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907190810_233.png?v=1.0",
+          "sourceRank": 31,
+          "goals": 4,
+          "apps": null,
+          "rating": 7.14,
+          "assists": 2
+        },
+        {
+          "id": "zb:8520",
+          "name": "罗卡",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215651_9316.png?v=1.0",
+          "sourceRank": 39,
+          "rating": 7.14,
+          "apps": null,
+          "assists": 1
+        },
+        {
+          "id": "zb:55233",
+          "name": "西蒙",
+          "team": "毕尔巴鄂竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907190456_1147.png?v=1.0",
+          "sourceRank": 40,
+          "rating": 7.14,
+          "apps": null
+        },
+        {
+          "id": "zb:8214",
+          "name": "布迪米尔",
+          "team": "奥萨苏纳",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007124811_3306.png?v=1.0",
+          "sourceRank": 6,
+          "goals": 10,
+          "apps": null,
+          "rating": 7.13
+        },
+        {
+          "id": "zb:148571",
+          "name": "卡梅洛",
+          "team": "巴列卡诺",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907174848_7305.png?v=1.0",
+          "sourceRank": 14,
+          "goals": 7,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.13
+        },
+        {
+          "id": "zb:155081",
+          "name": "卢卡·苏契奇",
+          "team": "皇家社会",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261007143117_9894.png?v=1.0",
+          "sourceRank": 16,
+          "goals": 6,
+          "apps": null,
+          "rating": 7.13
+        },
+        {
+          "id": "zb:unknown:658%3AYassir%20Zabiri",
+          "name": "Yassir Zabiri",
+          "team": "桑坦德竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/default-avatar.png?v=1.0",
+          "sourceRank": 42,
+          "rating": 7.13,
+          "apps": null
+        },
+        {
+          "id": "zb:61620",
+          "name": "李刚仁",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055348_2065.png?v=1.0",
+          "sourceRank": 46,
+          "goals": 3,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.13
+        },
+        {
+          "id": "zb:2299",
+          "name": "略伦特",
+          "team": "马德里竞技",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907055428_6305.png?v=1.0",
+          "sourceRank": 47,
+          "rating": 7.13,
+          "apps": null,
+          "goals": 1,
+          "assists": 1
+        },
+        {
+          "id": "zb:8511",
+          "name": "索里亚",
+          "team": "赫塔费",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250829030607_1958.png?v=1.0",
+          "sourceRank": 48,
+          "rating": 7.13,
+          "apps": null
+        },
+        {
+          "id": "zb:55226",
+          "name": "尤索夫·福法纳",
+          "team": "塞维利亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003112905_7102.png?v=1.0",
+          "sourceRank": 45,
+          "goals": 3,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.12
+        },
+        {
+          "id": "zb:525371",
+          "name": "纳坦",
+          "team": "皇家贝蒂斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916215151_6125.png?v=1.0",
+          "sourceRank": 50,
+          "rating": 7.12,
+          "apps": null,
+          "goals": 1
+        }
+      ],
+      "category": "rating",
+      "ok": true,
+      "leagueId": "esp.1",
+      "leagueName": "西甲",
+      "season": "2026",
+      "seasonLabel": "2026-27",
+      "source": "直播吧",
+      "updatedAt": "2026-12-24T14:15:19.120Z"
+    }
+  },
+  "standings": {
+    "rows": [
+      {
+        "id": "zb:565",
+        "rank": 1,
+        "team": "巴塞罗那",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_basailuona_365794.png",
+        "played": 18,
+        "win": 17,
+        "draw": 0,
+        "loss": 1,
+        "gf": 71,
+        "ga": 18,
+        "gd": 53,
+        "points": 51,
+        "zone": "z-cl"
+      },
+      {
+        "id": "zb:165",
+        "rank": 2,
+        "team": "皇家马德里",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiamadeli_641365.png",
+        "played": 18,
+        "win": 14,
+        "draw": 1,
+        "loss": 3,
+        "gf": 47,
+        "ga": 14,
+        "gd": 33,
+        "points": 43,
+        "zone": "z-cl"
+      },
+      {
+        "id": "zb:6",
+        "rank": 3,
+        "team": "马德里竞技",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_madelijingji_163773.png",
+        "played": 18,
+        "win": 12,
+        "draw": 2,
+        "loss": 4,
+        "gf": 39,
+        "ga": 22,
+        "gd": 17,
+        "points": 38,
+        "zone": "z-cl"
+      },
+      {
+        "id": "zb:621",
+        "rank": 4,
+        "team": "皇家贝蒂斯",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiabeidisi_877958.png",
+        "played": 17,
+        "win": 9,
+        "draw": 4,
+        "loss": 4,
+        "gf": 29,
+        "ga": 25,
+        "gd": 4,
+        "points": 31,
+        "zone": "z-cl"
+      },
+      {
+        "id": "zb:623",
+        "rank": 5,
+        "team": "塞维利亚",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_saiweiliya_174801.png",
+        "played": 17,
+        "win": 8,
+        "draw": 5,
+        "loss": 4,
+        "gf": 32,
+        "ga": 23,
+        "gd": 9,
+        "points": 29,
+        "zone": "z-el"
+      },
+      {
+        "id": "zb:301",
+        "rank": 6,
+        "team": "毕尔巴鄂竞技",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bierbaejingji_875398.png",
+        "played": 17,
+        "win": 7,
+        "draw": 6,
+        "loss": 4,
+        "gf": 28,
+        "ga": 18,
+        "gd": 10,
+        "points": 27,
+        "zone": "z-el"
+      },
+      {
+        "id": "zb:620",
+        "rank": 7,
+        "team": "比利亚雷亚尔",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_biliyaleiyaer_732128.png",
+        "played": 17,
+        "win": 8,
+        "draw": 3,
+        "loss": 6,
+        "gf": 29,
+        "ga": 21,
+        "gd": 8,
+        "points": 27,
+        "zone": ""
+      },
+      {
+        "id": "zb:618",
+        "rank": 8,
+        "team": "皇家社会",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiashehui_116528.png",
+        "played": 18,
+        "win": 8,
+        "draw": 1,
+        "loss": 9,
+        "gf": 28,
+        "ga": 37,
+        "gd": -9,
+        "points": 25,
+        "zone": ""
+      },
+      {
+        "id": "zb:622",
+        "rank": 9,
+        "team": "阿拉维斯",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_alaweisi_041258.png",
+        "played": 17,
+        "win": 6,
+        "draw": 6,
+        "loss": 5,
+        "gf": 27,
+        "ga": 24,
+        "gd": 3,
+        "points": 24,
+        "zone": ""
+      },
+      {
+        "id": "zb:613",
+        "rank": 10,
+        "team": "西班牙人",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_xibanyaren_183198.png",
+        "played": 17,
+        "win": 5,
+        "draw": 6,
+        "loss": 6,
+        "gf": 19,
+        "ga": 17,
+        "gd": 2,
+        "points": 21,
+        "zone": ""
+      },
+      {
+        "id": "zb:464",
+        "rank": 11,
+        "team": "巴列卡诺",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_baliekanuo_922046.png",
+        "played": 17,
+        "win": 6,
+        "draw": 3,
+        "loss": 8,
+        "gf": 21,
+        "ga": 32,
+        "gd": -11,
+        "points": 21,
+        "zone": ""
+      },
+      {
+        "id": "zb:658",
+        "rank": 12,
+        "team": "桑坦德竞技",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/01317e2439b143635ee65bef5ee5370b.png",
+        "played": 17,
+        "win": 6,
+        "draw": 3,
+        "loss": 8,
+        "gf": 25,
+        "ga": 40,
+        "gd": -15,
+        "points": 21,
+        "zone": ""
+      },
+      {
+        "id": "zb:318",
+        "rank": 13,
+        "team": "拉科鲁尼亚",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_lakeluniya_838942.png",
+        "played": 17,
+        "win": 4,
+        "draw": 7,
+        "loss": 6,
+        "gf": 20,
+        "ga": 27,
+        "gd": -7,
+        "points": 19,
+        "zone": ""
+      },
+      {
+        "id": "zb:462",
+        "rank": 14,
+        "team": "奥萨苏纳",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aosasuna_236657.png",
+        "played": 17,
+        "win": 5,
+        "draw": 4,
+        "loss": 8,
+        "gf": 17,
+        "ga": 32,
+        "gd": -15,
+        "points": 19,
+        "zone": ""
+      },
+      {
+        "id": "zb:614",
+        "rank": 15,
+        "team": "瓦伦西亚",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_walunxiya_082453.png",
+        "played": 17,
+        "win": 4,
+        "draw": 5,
+        "loss": 8,
+        "gf": 15,
+        "ga": 25,
+        "gd": -10,
+        "points": 17,
+        "zone": ""
+      },
+      {
+        "id": "zb:619",
+        "rank": 16,
+        "team": "赫塔费",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hetafei_575304.png",
+        "played": 17,
+        "win": 4,
+        "draw": 4,
+        "loss": 9,
+        "gf": 9,
+        "ga": 26,
+        "gd": -17,
+        "points": 16,
+        "zone": ""
+      },
+      {
+        "id": "zb:290",
+        "rank": 17,
+        "team": "塞尔塔",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weigesaierta_190336.png",
+        "played": 17,
+        "win": 2,
+        "draw": 8,
+        "loss": 7,
+        "gf": 14,
+        "ga": 21,
+        "gd": -7,
+        "points": 14,
+        "zone": ""
+      },
+      {
+        "id": "zb:616",
+        "rank": 18,
+        "team": "莱万特",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiwante_050133.png",
+        "played": 17,
+        "win": 2,
+        "draw": 7,
+        "loss": 8,
+        "gf": 22,
+        "ga": 31,
+        "gd": -9,
+        "points": 13,
+        "zone": "z-re"
+      },
+      {
+        "id": "zb:562",
+        "rank": 19,
+        "team": "埃尔切",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aierqie_805441.png",
+        "played": 17,
+        "win": 2,
+        "draw": 6,
+        "loss": 9,
+        "gf": 17,
+        "ga": 28,
+        "gd": -11,
+        "points": 12,
+        "zone": "z-re"
+      },
+      {
+        "id": "zb:615",
+        "rank": 20,
+        "team": "马拉加",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_malajia_575243.png",
+        "played": 17,
+        "win": 0,
+        "draw": 5,
+        "loss": 12,
+        "gf": 15,
+        "ga": 43,
+        "gd": -28,
+        "points": 5,
+        "zone": "z-re"
+      }
+    ],
+    "zoneLabels": {
+      "z-cl": "欧冠区",
+      "z-el": "欧联区",
+      "z-re": "降级区"
+    },
+    "ok": true,
+    "leagueId": "esp.1",
+    "leagueName": "西甲",
+    "season": "2026",
+    "seasonLabel": "2026-27",
+    "source": "直播吧",
+    "updatedAt": "2026-12-24T14:15:18.957Z"
+  },
+  "matches": {
+    "events": [
+      {
+        "id": "zb:2075480",
+        "leagueId": "esp.1",
+        "date": "2026-12-09T19:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:464",
+          "name": "巴列卡诺",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_baliekanuo_922046.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:301",
+          "name": "毕尔巴鄂竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bierbaejingji_875398.png",
+          "score": 5
+        }
+      },
+      {
+        "id": "zb:2075537",
+        "leagueId": "esp.1",
+        "date": "2026-11-30T20:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:613",
+          "name": "西班牙人",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_xibanyaren_183198.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:619",
+          "name": "赫塔费",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hetafei_575304.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2075543",
+        "leagueId": "esp.1",
+        "date": "2026-12-04T20:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:622",
+          "name": "阿拉维斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_alaweisi_041258.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:613",
+          "name": "西班牙人",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_xibanyaren_183198.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2075549",
+        "leagueId": "esp.1",
+        "date": "2026-12-05T13:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:658",
+          "name": "桑坦德竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/01317e2439b143635ee65bef5ee5370b.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:318",
+          "name": "拉科鲁尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/f24b6e95a522da6998f5d974c8afcdec.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2075550",
+        "leagueId": "esp.1",
+        "date": "2026-12-05T15:15:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:464",
+          "name": "巴列卡诺",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_baliekanuo_922046.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:616",
+          "name": "莱万特",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiwante_050133.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2075552",
+        "leagueId": "esp.1",
+        "date": "2026-12-05T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:620",
+          "name": "比利亚雷亚尔",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_biliyaleiyaer_732128.png",
+          "score": 3
+        },
+        "away": {
+          "id": "zb:618",
+          "name": "皇家社会",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiashehui_116528.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2075546",
+        "leagueId": "esp.1",
+        "date": "2026-12-05T20:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:565",
+          "name": "巴塞罗那",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_basailuona_365794.png",
+          "score": 4
+        },
+        "away": {
+          "id": "zb:290",
+          "name": "塞尔塔",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weigesaierta_190336.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2075548",
+        "leagueId": "esp.1",
+        "date": "2026-12-06T13:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:462",
+          "name": "奥萨苏纳",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aosasuna_236657.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:562",
+          "name": "埃尔切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aierqie_805441.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2075544",
+        "leagueId": "esp.1",
+        "date": "2026-12-06T15:15:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:301",
+          "name": "毕尔巴鄂竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bierbaejingji_875398.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:165",
+          "name": "皇家马德里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiamadeli_641365.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2075547",
+        "leagueId": "esp.1",
+        "date": "2026-12-06T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:619",
+          "name": "赫塔费",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hetafei_575304.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:614",
+          "name": "瓦伦西亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_walunxiya_082453.png",
+          "score": 3
+        }
+      },
+      {
+        "id": "zb:2075545",
+        "leagueId": "esp.1",
+        "date": "2026-12-06T20:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:6",
+          "name": "马德里竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_madelijingji_163773.png",
+          "score": 5
+        },
+        "away": {
+          "id": "zb:621",
+          "name": "皇家贝蒂斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiabeidisi_877958.png",
+          "score": 6
+        }
+      },
+      {
+        "id": "zb:2075551",
+        "leagueId": "esp.1",
+        "date": "2026-12-07T20:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:623",
+          "name": "塞维利亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_saiweiliya_174801.png",
+          "score": 6
+        },
+        "away": {
+          "id": "zb:615",
+          "name": "马拉加",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_malajia_575243.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2075557",
+        "leagueId": "esp.1",
+        "date": "2026-12-11T20:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:562",
+          "name": "埃尔切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aierqie_805441.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:623",
+          "name": "塞维利亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_saiweiliya_174801.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2075559",
+        "leagueId": "esp.1",
+        "date": "2026-12-12T13:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:616",
+          "name": "莱万特",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiwante_050133.png",
+          "score": 3
+        },
+        "away": {
+          "id": "zb:622",
+          "name": "阿拉维斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_alaweisi_041258.png",
+          "score": 3
+        }
+      },
+      {
+        "id": "zb:2075563",
+        "leagueId": "esp.1",
+        "date": "2026-12-12T15:15:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:620",
+          "name": "比利亚雷亚尔",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_biliyaleiyaer_732128.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:464",
+          "name": "巴列卡诺",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_baliekanuo_922046.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2075560",
+        "leagueId": "esp.1",
+        "date": "2026-12-12T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:615",
+          "name": "马拉加",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_malajia_575243.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:565",
+          "name": "巴塞罗那",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_basailuona_365794.png",
+          "score": 6
+        }
+      },
+      {
+        "id": "zb:2075555",
+        "leagueId": "esp.1",
+        "date": "2026-12-12T20:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:621",
+          "name": "皇家贝蒂斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiabeidisi_877958.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:658",
+          "name": "桑坦德竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/01317e2439b143635ee65bef5ee5370b.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2075554",
+        "leagueId": "esp.1",
+        "date": "2026-12-13T13:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:6",
+          "name": "马德里竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_madelijingji_163773.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:614",
+          "name": "瓦伦西亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_walunxiya_082453.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2075556",
+        "leagueId": "esp.1",
+        "date": "2026-12-13T15:15:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:318",
+          "name": "拉科鲁尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/f24b6e95a522da6998f5d974c8afcdec.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:301",
+          "name": "毕尔巴鄂竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bierbaejingji_875398.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2075562",
+        "leagueId": "esp.1",
+        "date": "2026-12-13T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:618",
+          "name": "皇家社会",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiashehui_116528.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:619",
+          "name": "赫塔费",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hetafei_575304.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2075561",
+        "leagueId": "esp.1",
+        "date": "2026-12-13T20:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:165",
+          "name": "皇家马德里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiamadeli_641365.png",
+          "score": 5
+        },
+        "away": {
+          "id": "zb:462",
+          "name": "奥萨苏纳",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aosasuna_236657.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2075558",
+        "leagueId": "esp.1",
+        "date": "2026-12-14T20:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:613",
+          "name": "西班牙人",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_xibanyaren_183198.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:290",
+          "name": "塞尔塔",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weigesaierta_190336.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2075572",
+        "leagueId": "esp.1",
+        "date": "2026-12-19T13:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:623",
+          "name": "塞维利亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_saiweiliya_174801.png",
+          "score": 4
+        },
+        "away": {
+          "id": "zb:658",
+          "name": "桑坦德竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/01317e2439b143635ee65bef5ee5370b.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2075573",
+        "leagueId": "esp.1",
+        "date": "2026-12-19T15:15:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:614",
+          "name": "瓦伦西亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_walunxiya_082453.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:613",
+          "name": "西班牙人",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_xibanyaren_183198.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2075570",
+        "leagueId": "esp.1",
+        "date": "2026-12-19T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:462",
+          "name": "奥萨苏纳",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aosasuna_236657.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:620",
+          "name": "比利亚雷亚尔",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_biliyaleiyaer_732128.png",
+          "score": 3
+        }
+      },
+      {
+        "id": "zb:2075568",
+        "leagueId": "esp.1",
+        "date": "2026-12-19T20:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:565",
+          "name": "巴塞罗那",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_basailuona_365794.png",
+          "score": 3
+        },
+        "away": {
+          "id": "zb:618",
+          "name": "皇家社会",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiashehui_116528.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2075571",
+        "leagueId": "esp.1",
+        "date": "2026-12-20T13:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:464",
+          "name": "巴列卡诺",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_baliekanuo_922046.png",
+          "score": 3
+        },
+        "away": {
+          "id": "zb:615",
+          "name": "马拉加",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_malajia_575243.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2075566",
+        "leagueId": "esp.1",
+        "date": "2026-12-20T15:15:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:290",
+          "name": "塞尔塔",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weigesaierta_190336.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:6",
+          "name": "马德里竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_madelijingji_163773.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2075564",
+        "leagueId": "esp.1",
+        "date": "2026-12-20T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:622",
+          "name": "阿拉维斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_alaweisi_041258.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:562",
+          "name": "埃尔切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aierqie_805441.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2075569",
+        "leagueId": "esp.1",
+        "date": "2026-12-20T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:619",
+          "name": "赫塔费",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hetafei_575304.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:616",
+          "name": "莱万特",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiwante_050133.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2075567",
+        "leagueId": "esp.1",
+        "date": "2026-12-20T20:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:318",
+          "name": "拉科鲁尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_lakeluniya_838942.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:165",
+          "name": "皇家马德里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiamadeli_641365.png",
+          "score": 3
+        }
+      },
+      {
+        "id": "zb:2075565",
+        "leagueId": "esp.1",
+        "date": "2026-12-21T20:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:301",
+          "name": "毕尔巴鄂竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bierbaejingji_875398.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:621",
+          "name": "皇家贝蒂斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiabeidisi_877958.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2075580",
+        "leagueId": "esp.1",
+        "date": "2027-01-02T13:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:464",
+          "name": "巴列卡诺",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_baliekanuo_922046.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:6",
+          "name": "马德里竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_madelijingji_163773.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075577",
+        "leagueId": "esp.1",
+        "date": "2027-01-02T15:15:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:616",
+          "name": "莱万特",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiwante_050133.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:614",
+          "name": "瓦伦西亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_walunxiya_082453.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075582",
+        "leagueId": "esp.1",
+        "date": "2027-01-02T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:618",
+          "name": "皇家社会",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiashehui_116528.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:462",
+          "name": "奥萨苏纳",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aosasuna_236657.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075576",
+        "leagueId": "esp.1",
+        "date": "2027-01-02T20:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:613",
+          "name": "西班牙人",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_xibanyaren_183198.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:565",
+          "name": "巴塞罗那",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_basailuona_365794.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075583",
+        "leagueId": "esp.1",
+        "date": "2027-01-03T13:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:620",
+          "name": "比利亚雷亚尔",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_biliyaleiyaer_732128.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:623",
+          "name": "塞维利亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_saiweiliya_174801.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075581",
+        "leagueId": "esp.1",
+        "date": "2027-01-03T15:15:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:165",
+          "name": "皇家马德里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiamadeli_641365.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:619",
+          "name": "赫塔费",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hetafei_575304.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075578",
+        "leagueId": "esp.1",
+        "date": "2027-01-03T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:615",
+          "name": "马拉加",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_malajia_575243.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:562",
+          "name": "埃尔切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aierqie_805441.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075579",
+        "leagueId": "esp.1",
+        "date": "2027-01-03T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:658",
+          "name": "桑坦德竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/01317e2439b143635ee65bef5ee5370b.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:301",
+          "name": "毕尔巴鄂竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bierbaejingji_875398.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075575",
+        "leagueId": "esp.1",
+        "date": "2027-01-03T20:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:290",
+          "name": "塞尔塔",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weigesaierta_190336.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:318",
+          "name": "拉科鲁尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_lakeluniya_838942.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075574",
+        "leagueId": "esp.1",
+        "date": "2027-01-04T20:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:621",
+          "name": "皇家贝蒂斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiabeidisi_877958.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:622",
+          "name": "阿拉维斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_alaweisi_041258.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075588",
+        "leagueId": "esp.1",
+        "date": "2027-01-08T20:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:562",
+          "name": "埃尔切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aierqie_805441.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:619",
+          "name": "赫塔费",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hetafei_575304.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075585",
+        "leagueId": "esp.1",
+        "date": "2027-01-09T13:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:6",
+          "name": "马德里竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_madelijingji_163773.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:658",
+          "name": "桑坦德竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/01317e2439b143635ee65bef5ee5370b.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075587",
+        "leagueId": "esp.1",
+        "date": "2027-01-09T15:15:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:318",
+          "name": "拉科鲁尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_lakeluniya_838942.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:464",
+          "name": "巴列卡诺",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_baliekanuo_922046.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075592",
+        "leagueId": "esp.1",
+        "date": "2027-01-09T20:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:165",
+          "name": "皇家马德里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiamadeli_641365.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:616",
+          "name": "莱万特",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiwante_050133.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075584",
+        "leagueId": "esp.1",
+        "date": "2027-01-10T13:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:622",
+          "name": "阿拉维斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_alaweisi_041258.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:618",
+          "name": "皇家社会",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiashehui_116528.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075589",
+        "leagueId": "esp.1",
+        "date": "2027-01-10T15:15:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:613",
+          "name": "西班牙人",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_xibanyaren_183198.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:621",
+          "name": "皇家贝蒂斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiabeidisi_877958.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075591",
+        "leagueId": "esp.1",
+        "date": "2027-01-10T15:15:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:614",
+          "name": "瓦伦西亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_walunxiya_082453.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:615",
+          "name": "马拉加",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_malajia_575243.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075586",
+        "leagueId": "esp.1",
+        "date": "2027-01-10T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:301",
+          "name": "毕尔巴鄂竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bierbaejingji_875398.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:620",
+          "name": "比利亚雷亚尔",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_biliyaleiyaer_732128.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075590",
+        "leagueId": "esp.1",
+        "date": "2027-01-10T20:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:462",
+          "name": "奥萨苏纳",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aosasuna_236657.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:565",
+          "name": "巴塞罗那",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_basailuona_365794.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075593",
+        "leagueId": "esp.1",
+        "date": "2027-01-11T20:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:623",
+          "name": "塞维利亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_saiweiliya_174801.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:290",
+          "name": "塞尔塔",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weigesaierta_190336.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075594",
+        "leagueId": "esp.1",
+        "date": "2027-01-16T19:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:6",
+          "name": "马德里竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_madelijingji_163773.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:618",
+          "name": "皇家社会",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiashehui_116528.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075595",
+        "leagueId": "esp.1",
+        "date": "2027-01-16T19:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:621",
+          "name": "皇家贝蒂斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiabeidisi_877958.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:318",
+          "name": "拉科鲁尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_lakeluniya_838942.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075596",
+        "leagueId": "esp.1",
+        "date": "2027-01-16T19:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:290",
+          "name": "塞尔塔",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weigesaierta_190336.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:614",
+          "name": "瓦伦西亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_walunxiya_082453.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075597",
+        "leagueId": "esp.1",
+        "date": "2027-01-16T19:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:565",
+          "name": "巴塞罗那",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_basailuona_365794.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:562",
+          "name": "埃尔切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aierqie_805441.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075598",
+        "leagueId": "esp.1",
+        "date": "2027-01-16T19:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:619",
+          "name": "赫塔费",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hetafei_575304.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:301",
+          "name": "毕尔巴鄂竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bierbaejingji_875398.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075599",
+        "leagueId": "esp.1",
+        "date": "2027-01-16T19:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:616",
+          "name": "莱万特",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiwante_050133.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:613",
+          "name": "西班牙人",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_xibanyaren_183198.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075600",
+        "leagueId": "esp.1",
+        "date": "2027-01-16T19:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:615",
+          "name": "马拉加",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_malajia_575243.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:165",
+          "name": "皇家马德里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiamadeli_641365.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075601",
+        "leagueId": "esp.1",
+        "date": "2027-01-16T19:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:658",
+          "name": "桑坦德竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/01317e2439b143635ee65bef5ee5370b.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:462",
+          "name": "奥萨苏纳",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aosasuna_236657.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075602",
+        "leagueId": "esp.1",
+        "date": "2027-01-16T19:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:464",
+          "name": "巴列卡诺",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_baliekanuo_922046.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:623",
+          "name": "塞维利亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_saiweiliya_174801.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075603",
+        "leagueId": "esp.1",
+        "date": "2027-01-16T19:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:620",
+          "name": "比利亚雷亚尔",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_biliyaleiyaer_732128.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:622",
+          "name": "阿拉维斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_alaweisi_041258.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2075635",
+        "leagueId": "esp.1",
+        "date": "2026-12-02T18:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:618",
+          "name": "皇家社会",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiashehui_116528.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:165",
+          "name": "皇家马德里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huangjiamadeli_641365.png",
+          "score": 4
+        }
+      },
+      {
+        "id": "zb:2075633",
+        "leagueId": "esp.1",
+        "date": "2026-12-02T20:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:565",
+          "name": "巴塞罗那",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_basailuona_365794.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:6",
+          "name": "马德里竞技",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_madelijingji_163773.png",
+          "score": 1
+        }
+      }
+    ],
+    "fullSeason": false,
+    "ok": true,
+    "leagueId": "esp.1",
+    "leagueName": "西甲",
+    "season": "2026",
+    "seasonLabel": "2026-27",
+    "source": "直播吧",
+    "updatedAt": "2026-12-24T14:15:18.964Z",
+    "coverageFrom": "2026-11-30",
+    "coverageTo": "2027-01-17",
+    "center": "2026-12-24"
+  }
+}

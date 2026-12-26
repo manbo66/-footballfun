@@ -1,0 +1,3481 @@
+{
+  "season": "2026",
+  "players": {
+    "goals": {
+      "players": [
+        {
+          "id": "zb:92722",
+          "name": "马伦",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151546_9575.png?v=1.0",
+          "sourceRank": 1,
+          "goals": 14,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.59
+        },
+        {
+          "id": "zb:689016",
+          "name": "瓦雷拉",
+          "team": "蒙扎",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261002171812_7632.png?v=1.0",
+          "sourceRank": 2,
+          "goals": 13,
+          "apps": null,
+          "rating": 7.26
+        },
+        {
+          "id": "zb:96752",
+          "name": "克尔斯托维奇",
+          "team": "亚特兰大",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004081800_2006.png?v=1.0",
+          "sourceRank": 3,
+          "goals": 11,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.41
+        },
+        {
+          "id": "zb:9732",
+          "name": "图拉姆",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052731_8461.png?v=1.0",
+          "sourceRank": 4,
+          "goals": 10,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.64
+        },
+        {
+          "id": "zb:308927",
+          "name": "皮奥",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052915_2563.png?v=1.0",
+          "sourceRank": 5,
+          "goals": 9,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:198496",
+          "name": "莱蒙多",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006225925_3917.png?v=1.0",
+          "sourceRank": 6,
+          "goals": 9,
+          "apps": null
+        },
+        {
+          "id": "zb:3485",
+          "name": "普利西奇",
+          "team": "AC米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907193741_1247.png?v=1.0",
+          "sourceRank": 7,
+          "goals": 7,
+          "apps": null,
+          "rating": 7.41
+        },
+        {
+          "id": "zb:54524",
+          "name": "劳塔罗",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052737_9891.png?v=1.0",
+          "sourceRank": 8,
+          "goals": 7,
+          "apps": null,
+          "assists": 5
+        },
+        {
+          "id": "zb:98676",
+          "name": "杜维卡斯",
+          "team": "科莫",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260912222809_8201.png?v=1.0",
+          "sourceRank": 9,
+          "goals": 7,
+          "apps": null
+        },
+        {
+          "id": "zb:513435",
+          "name": "诺斯林",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022541_9524.png?v=1.0",
+          "sourceRank": 10,
+          "goals": 7,
+          "apps": null,
+          "assists": 5
+        },
+        {
+          "id": "zb:525688",
+          "name": "佩莱格里诺",
+          "team": "佛罗伦萨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003131133_3575.png?v=1.0",
+          "sourceRank": 11,
+          "goals": 7,
+          "apps": null
+        },
+        {
+          "id": "zb:2537",
+          "name": "亚当斯",
+          "team": "都灵",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003141404_7357.png?v=1.0",
+          "sourceRank": 12,
+          "goals": 6,
+          "apps": null
+        },
+        {
+          "id": "zb:9933",
+          "name": "拉比奥",
+          "team": "AC米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907193750_9671.png?v=1.0",
+          "sourceRank": 13,
+          "goals": 6,
+          "apps": null,
+          "assists": 6,
+          "rating": 7.53
+        },
+        {
+          "id": "zb:125172",
+          "name": "弗拉泰西",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022553_4568.png?v=1.0",
+          "sourceRank": 14,
+          "goals": 6,
+          "apps": null
+        },
+        {
+          "id": "zb:156238",
+          "name": "伊萨克森",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022535_5652.png?v=1.0",
+          "sourceRank": 15,
+          "goals": 6,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.48
+        },
+        {
+          "id": "zb:157433",
+          "name": "奥萨马季奇",
+          "team": "热那亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003195949_2397.png?v=1.0",
+          "sourceRank": 16,
+          "goals": 6,
+          "apps": null
+        },
+        {
+          "id": "zb:308224",
+          "name": "西塞",
+          "team": "AC米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907194041_286.png?v=1.0",
+          "sourceRank": 17,
+          "goals": 6,
+          "apps": null
+        },
+        {
+          "id": "zb:45889",
+          "name": "麦克托米奈",
+          "team": "那不勒斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916204015_3494.png?v=1.0",
+          "sourceRank": 18,
+          "goals": 5,
+          "apps": null,
+          "rating": 7.25
+        },
+        {
+          "id": "zb:155058",
+          "name": "苏莱",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151608_5628.png?v=1.0",
+          "sourceRank": 19,
+          "goals": 5,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.63
+        },
+        {
+          "id": "zb:260107",
+          "name": "帕斯",
+          "team": "科莫",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260912222815_5539.png?v=1.0",
+          "sourceRank": 20,
+          "goals": 5,
+          "apps": null,
+          "assists": 5,
+          "rating": 7.33
+        },
+        {
+          "id": "zb:536401",
+          "name": "莫拉",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151908_6517.png?v=1.0",
+          "sourceRank": 21,
+          "goals": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:66571",
+          "name": "丹尼尔·马尔蒂尼",
+          "team": "卡利亚里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922212621_5826.png?v=1.0",
+          "sourceRank": 22,
+          "goals": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:125535",
+          "name": "卡洛",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006225959_2917.png?v=1.0",
+          "sourceRank": 23,
+          "goals": 5,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.54
+        },
+        {
+          "id": "zb:148900",
+          "name": "沃尔特马德",
+          "team": "尤文图斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908232250_1653.png?v=1.0",
+          "sourceRank": 24,
+          "goals": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:7977",
+          "name": "扎卡尼",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022529_2949.png?v=1.0",
+          "sourceRank": 25,
+          "goals": 5,
+          "apps": null,
+          "assists": 7,
+          "rating": 7.6
+        },
+        {
+          "id": "zb:7953",
+          "name": "巴雷拉",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052827_6475.png?v=1.0",
+          "sourceRank": 26,
+          "goals": 4,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.27
+        },
+        {
+          "id": "zb:55828",
+          "name": "埃尔马斯",
+          "team": "亚特兰大",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004081807_9774.png?v=1.0",
+          "sourceRank": 27,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:109556",
+          "name": "施密德",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006225934_3208.png?v=1.0",
+          "sourceRank": 28,
+          "goals": 4,
+          "apps": null,
+          "assists": 4
+        },
+        {
+          "id": "zb:179170",
+          "name": "波切克",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006230236_5404.png?v=1.0",
+          "sourceRank": 29,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:238065",
+          "name": "霍伊伦",
+          "team": "那不勒斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916204123_5705.png?v=1.0",
+          "sourceRank": 30,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:306136",
+          "name": "莫雷拉",
+          "team": "AC米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260821230014_1165.png?v=1.0",
+          "sourceRank": 31,
+          "goals": 4,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.67
+        },
+        {
+          "id": "zb:507735",
+          "name": "马斯坦托诺",
+          "team": "佛罗伦萨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003131128_189.png?v=1.0",
+          "sourceRank": 32,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:526138",
+          "name": "拉蒙",
+          "team": "科莫",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260912222728_2245.png?v=1.0",
+          "sourceRank": 33,
+          "goals": 4,
+          "apps": null,
+          "rating": 7.51
+        },
+        {
+          "id": "zb:2085",
+          "name": "德布劳内",
+          "team": "那不勒斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916204033_8793.png?v=1.0",
+          "sourceRank": 34,
+          "goals": 4,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.28
+        },
+        {
+          "id": "zb:3067",
+          "name": "凯西",
+          "team": "亚特兰大",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004081639_2312.png?v=1.0",
+          "sourceRank": 35,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:8188",
+          "name": "小西蒙尼",
+          "team": "都灵",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003141357_2932.png?v=1.0",
+          "sourceRank": 36,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:54515",
+          "name": "扎尼奥洛",
+          "team": "乌迪内斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004083953_3113.png?v=1.0",
+          "sourceRank": 37,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:54704",
+          "name": "布雷默",
+          "team": "尤文图斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908231945_2428.png?v=1.0",
+          "sourceRank": 38,
+          "goals": 3,
+          "apps": null,
+          "rating": 7.18
+        },
+        {
+          "id": "zb:92068",
+          "name": "梅西亚斯",
+          "team": "热那亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003195900_6709.png?v=1.0",
+          "sourceRank": 39,
+          "goals": 3,
+          "apps": null,
+          "rating": 7.26
+        },
+        {
+          "id": "zb:98276",
+          "name": "埃克勒卡姆",
+          "team": "乌迪内斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004084121_5957.png?v=1.0",
+          "sourceRank": 40,
+          "goals": 3,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:100013",
+          "name": "德凯特拉雷",
+          "team": "亚特兰大",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004081626_2430.png?v=1.0",
+          "sourceRank": 41,
+          "goals": 3,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.19
+        },
+        {
+          "id": "zb:123854",
+          "name": "阿科尔·亚当斯",
+          "team": "威尼斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003192424_7048.png?v=1.0",
+          "sourceRank": 42,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:123897",
+          "name": "托尔斯特韦特",
+          "team": "萨索洛",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006134340_6869.png?v=1.0",
+          "sourceRank": 43,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:154478",
+          "name": "波贝加",
+          "team": "博洛尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916235643_7094.png?v=1.0",
+          "sourceRank": 44,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:231705",
+          "name": "姆班古拉",
+          "team": "博洛尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916235746_7124.png?v=1.0",
+          "sourceRank": 45,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:234560",
+          "name": "巴图里纳",
+          "team": "科莫",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260912223020_554.png?v=1.0",
+          "sourceRank": 46,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:235004",
+          "name": "博尼",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052755_3967.png?v=1.0",
+          "sourceRank": 47,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:304725",
+          "name": "皮西利",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151853_3445.png?v=1.0",
+          "sourceRank": 48,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:510567",
+          "name": "克韦纳泽",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006230020_5905.png?v=1.0",
+          "sourceRank": 49,
+          "goals": 3,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.26
+        },
+        {
+          "id": "zb:540277",
+          "name": "恩杰",
+          "team": "佛罗伦萨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003131103_2643.png?v=1.0",
+          "sourceRank": 50,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:667854",
+          "name": "盖杰米斯",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006225918_5737.png?v=1.0",
+          "sourceRank": 51,
+          "goals": 3,
+          "apps": null,
+          "assists": 5,
+          "rating": 7.21
+        },
+        {
+          "id": "zb:715460",
+          "name": "隆塔尼",
+          "team": "帕尔马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006140556_1417.png?v=1.0",
+          "sourceRank": 52,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:719210",
+          "name": "阿季奇",
+          "team": "萨索洛",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006134233_8616.png?v=1.0",
+          "sourceRank": 53,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:753111",
+          "name": "杰·罗宾逊",
+          "team": "蒙扎",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261002172039_404.png?v=1.0",
+          "sourceRank": 54,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:3063",
+          "name": "恰尔汗奥卢",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052806_5069.png?v=1.0",
+          "sourceRank": 55,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:4709",
+          "name": "穆阿尼",
+          "team": "尤文图斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908232024_7963.png?v=1.0",
+          "sourceRank": 56,
+          "goals": 3,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:8223",
+          "name": "曼德拉戈拉",
+          "team": "都灵",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003140930_6646.png?v=1.0",
+          "sourceRank": 57,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:81522",
+          "name": "S·埃斯波西托",
+          "team": "萨索洛",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006134549_3333.png?v=1.0",
+          "sourceRank": 58,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:136892",
+          "name": "拉莫斯",
+          "team": "AC米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260821230025_4559.png?v=1.0",
+          "sourceRank": 59,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:7771",
+          "name": "贝纳德斯基",
+          "team": "博洛尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916235736_1096.png?v=1.0",
+          "sourceRank": 60,
+          "goals": 3,
+          "apps": null
+        }
+      ],
+      "category": "goals",
+      "ok": true,
+      "leagueId": "ita.1",
+      "leagueName": "意甲",
+      "season": "2026",
+      "seasonLabel": "2026-27",
+      "source": "直播吧",
+      "updatedAt": "2026-12-24T14:15:19.062Z"
+    },
+    "assists": {
+      "players": [
+        {
+          "id": "zb:91124",
+          "name": "扎莱夫斯基",
+          "team": "亚特兰大",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004081741_4011.png?v=1.0",
+          "sourceRank": 1,
+          "assists": 8,
+          "apps": null,
+          "rating": 7.41
+        },
+        {
+          "id": "zb:7977",
+          "name": "扎卡尼",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022529_2949.png?v=1.0",
+          "sourceRank": 25,
+          "goals": 5,
+          "apps": null,
+          "assists": 7,
+          "rating": 7.6
+        },
+        {
+          "id": "zb:61636",
+          "name": "胡安·米兰达",
+          "team": "博洛尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260917000749_9220.png?v=1.0",
+          "sourceRank": 4,
+          "assists": 6,
+          "apps": null
+        },
+        {
+          "id": "zb:9933",
+          "name": "拉比奥",
+          "team": "AC米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907193750_9671.png?v=1.0",
+          "sourceRank": 13,
+          "goals": 6,
+          "apps": null,
+          "assists": 6,
+          "rating": 7.53
+        },
+        {
+          "id": "zb:54522",
+          "name": "迪马尔科",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052859_9227.png?v=1.0",
+          "sourceRank": 5,
+          "assists": 5,
+          "apps": null,
+          "rating": 7.16
+        },
+        {
+          "id": "zb:198273",
+          "name": "迪乌夫",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052801_9552.png?v=1.0",
+          "sourceRank": 6,
+          "assists": 5,
+          "apps": null,
+          "rating": 7.22
+        },
+        {
+          "id": "zb:54524",
+          "name": "劳塔罗",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052737_9891.png?v=1.0",
+          "sourceRank": 8,
+          "goals": 7,
+          "apps": null,
+          "assists": 5
+        },
+        {
+          "id": "zb:88473",
+          "name": "泽尔宾",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006230549_5016.png?v=1.0",
+          "sourceRank": 9,
+          "assists": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:513435",
+          "name": "诺斯林",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022541_9524.png?v=1.0",
+          "sourceRank": 10,
+          "goals": 7,
+          "apps": null,
+          "assists": 5
+        },
+        {
+          "id": "zb:231727",
+          "name": "吉内蒂斯",
+          "team": "都灵",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003143557_5297.png?v=1.0",
+          "sourceRank": 10,
+          "assists": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:536957",
+          "name": "韦斯利",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151845_4812.png?v=1.0",
+          "sourceRank": 12,
+          "assists": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:260107",
+          "name": "帕斯",
+          "team": "科莫",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260912222815_5539.png?v=1.0",
+          "sourceRank": 20,
+          "goals": 5,
+          "apps": null,
+          "assists": 5,
+          "rating": 7.33
+        },
+        {
+          "id": "zb:667854",
+          "name": "盖杰米斯",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006225918_5737.png?v=1.0",
+          "sourceRank": 51,
+          "goals": 3,
+          "apps": null,
+          "assists": 5,
+          "rating": 7.21
+        },
+        {
+          "id": "zb:152870",
+          "name": "扬·库托",
+          "team": "科莫",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260912223040_3799.png?v=1.0",
+          "sourceRank": 14,
+          "assists": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:156238",
+          "name": "伊萨克森",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022535_5652.png?v=1.0",
+          "sourceRank": 15,
+          "goals": 6,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.48
+        },
+        {
+          "id": "zb:8043",
+          "name": "波利塔诺",
+          "team": "那不勒斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916204152_9065.png?v=1.0",
+          "sourceRank": 15,
+          "assists": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:95932",
+          "name": "塔瓦雷斯",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022558_6327.png?v=1.0",
+          "sourceRank": 19,
+          "assists": 4,
+          "apps": null,
+          "rating": 7.25
+        },
+        {
+          "id": "zb:7770",
+          "name": "迪巴拉",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151806_1639.png?v=1.0",
+          "sourceRank": 21,
+          "assists": 4,
+          "apps": null,
+          "rating": 7.57
+        },
+        {
+          "id": "zb:526119",
+          "name": "A·希门尼斯",
+          "team": "佛罗伦萨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003131045_3198.png?v=1.0",
+          "sourceRank": 22,
+          "assists": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:109556",
+          "name": "施密德",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006225934_3208.png?v=1.0",
+          "sourceRank": 28,
+          "goals": 4,
+          "apps": null,
+          "assists": 4
+        },
+        {
+          "id": "zb:306136",
+          "name": "莫雷拉",
+          "team": "AC米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260821230014_1165.png?v=1.0",
+          "sourceRank": 31,
+          "goals": 4,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.67
+        },
+        {
+          "id": "zb:510567",
+          "name": "克韦纳泽",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006230020_5905.png?v=1.0",
+          "sourceRank": 49,
+          "goals": 3,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.26
+        },
+        {
+          "id": "zb:92722",
+          "name": "马伦",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151546_9575.png?v=1.0",
+          "sourceRank": 1,
+          "goals": 14,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.59
+        },
+        {
+          "id": "zb:9732",
+          "name": "图拉姆",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052731_8461.png?v=1.0",
+          "sourceRank": 4,
+          "goals": 10,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.64
+        },
+        {
+          "id": "zb:155058",
+          "name": "苏莱",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151608_5628.png?v=1.0",
+          "sourceRank": 19,
+          "goals": 5,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.63
+        },
+        {
+          "id": "zb:225071",
+          "name": "曼加斯",
+          "team": "蒙扎",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261002171729_6200.png?v=1.0",
+          "sourceRank": 25,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:7953",
+          "name": "巴雷拉",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052827_6475.png?v=1.0",
+          "sourceRank": 26,
+          "goals": 4,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.27
+        },
+        {
+          "id": "zb:9763",
+          "name": "卡马拉",
+          "team": "乌迪内斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004083959_8499.png?v=1.0",
+          "sourceRank": 26,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:55071",
+          "name": "迪洛伦佐",
+          "team": "那不勒斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916204159_7329.png?v=1.0",
+          "sourceRank": 27,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:95125",
+          "name": "热格罗瓦",
+          "team": "尤文图斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908232037_7611.png?v=1.0",
+          "sourceRank": 28,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:511800",
+          "name": "海尼奥特",
+          "team": "威尼斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003184415_5378.png?v=1.0",
+          "sourceRank": 29,
+          "assists": 3,
+          "apps": null,
+          "rating": 7.2
+        },
+        {
+          "id": "zb:99565",
+          "name": "布西奥",
+          "team": "威尼斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003183952_298.png?v=1.0",
+          "sourceRank": 30,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:90965",
+          "name": "巴什鲁",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022514_8859.png?v=1.0",
+          "sourceRank": 32,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:144973",
+          "name": "坎比亚吉",
+          "team": "博洛尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260917000441_4845.png?v=1.0",
+          "sourceRank": 33,
+          "assists": 3,
+          "apps": null,
+          "rating": 7.34
+        },
+        {
+          "id": "zb:126130",
+          "name": "丹尼·莫塔",
+          "team": "蒙扎",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261002172045_9990.png?v=1.0",
+          "sourceRank": 36,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:506703",
+          "name": "贝尔加利",
+          "team": "都灵",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003143545_7972.png?v=1.0",
+          "sourceRank": 37,
+          "assists": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:100013",
+          "name": "德凯特拉雷",
+          "team": "亚特兰大",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004081626_2430.png?v=1.0",
+          "sourceRank": 41,
+          "goals": 3,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.19
+        },
+        {
+          "id": "zb:96752",
+          "name": "克尔斯托维奇",
+          "team": "亚特兰大",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004081800_2006.png?v=1.0",
+          "sourceRank": 3,
+          "goals": 11,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.41
+        },
+        {
+          "id": "zb:308927",
+          "name": "皮奥",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052915_2563.png?v=1.0",
+          "sourceRank": 5,
+          "goals": 9,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:125535",
+          "name": "卡洛",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006225959_2917.png?v=1.0",
+          "sourceRank": 23,
+          "goals": 5,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.54
+        },
+        {
+          "id": "zb:2085",
+          "name": "德布劳内",
+          "team": "那不勒斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916204033_8793.png?v=1.0",
+          "sourceRank": 34,
+          "goals": 4,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.28
+        },
+        {
+          "id": "zb:3509",
+          "name": "泽林斯基",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052719_7942.png?v=1.0",
+          "sourceRank": 39,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:98276",
+          "name": "埃克勒卡姆",
+          "team": "乌迪内斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004084121_5957.png?v=1.0",
+          "sourceRank": 40,
+          "goals": 3,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:97221",
+          "name": "奥古斯托",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052846_792.png?v=1.0",
+          "sourceRank": 40,
+          "assists": 2,
+          "apps": null,
+          "rating": 7.31
+        },
+        {
+          "id": "zb:126160",
+          "name": "比林德利",
+          "team": "蒙扎",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261002171859_6936.png?v=1.0",
+          "sourceRank": 41,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:311395",
+          "name": "瓦莱",
+          "team": "科莫",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260912222721_7779.png?v=1.0",
+          "sourceRank": 43,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:70643",
+          "name": "卡奎雷特",
+          "team": "科莫",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260912222758_9335.png?v=1.0",
+          "sourceRank": 44,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:155285",
+          "name": "巴尔丹齐",
+          "team": "热那亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003195847_9283.png?v=1.0",
+          "sourceRank": 45,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:66575",
+          "name": "科隆博",
+          "team": "热那亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003200039_794.png?v=1.0",
+          "sourceRank": 46,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:98285",
+          "name": "诺阿·朗",
+          "team": "那不勒斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916204321_905.png?v=1.0",
+          "sourceRank": 48,
+          "assists": 2,
+          "apps": null,
+          "rating": 7.26
+        },
+        {
+          "id": "zb:739936",
+          "name": "保罗·门迪",
+          "team": "卡利亚里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922224523_6184.png?v=1.0",
+          "sourceRank": 49,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:145698",
+          "name": "阿多博",
+          "team": "卡利亚里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922211943_8631.png?v=1.0",
+          "sourceRank": 50,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:5965",
+          "name": "道格拉斯·路易斯",
+          "team": "尤文图斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908232044_9204.png?v=1.0",
+          "sourceRank": 51,
+          "assists": 2,
+          "apps": null,
+          "rating": 7.29
+        },
+        {
+          "id": "zb:181809",
+          "name": "孔塞桑",
+          "team": "尤文图斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908232011_125.png?v=1.0",
+          "sourceRank": 52,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:69527",
+          "name": "马西尼",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006230211_4749.png?v=1.0",
+          "sourceRank": 55,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:4709",
+          "name": "穆阿尼",
+          "team": "尤文图斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908232024_7963.png?v=1.0",
+          "sourceRank": 56,
+          "goals": 3,
+          "apps": null,
+          "assists": 2
+        },
+        {
+          "id": "zb:521295",
+          "name": "达尼洛·维加",
+          "team": "莱切",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260917042300_7314.png?v=1.0",
+          "sourceRank": 56,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:66557",
+          "name": "贝拉诺瓦",
+          "team": "亚特兰大",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004081620_7836.png?v=1.0",
+          "sourceRank": 58,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:1716",
+          "name": "马蒂奇",
+          "team": "萨索洛",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006134239_3356.png?v=1.0",
+          "sourceRank": 59,
+          "assists": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:687329",
+          "name": "巴科拉",
+          "team": "萨索洛",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006134506_1465.png?v=1.0",
+          "sourceRank": 60,
+          "assists": 2,
+          "apps": null
+        }
+      ],
+      "category": "assists",
+      "ok": true,
+      "leagueId": "ita.1",
+      "leagueName": "意甲",
+      "season": "2026",
+      "seasonLabel": "2026-27",
+      "source": "直播吧",
+      "updatedAt": "2026-12-24T14:15:19.097Z"
+    },
+    "rating": {
+      "players": [
+        {
+          "id": "zb:98722",
+          "name": "曼达斯",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022654_6436.png?v=1.0",
+          "sourceRank": 1,
+          "rating": 7.8,
+          "apps": null
+        },
+        {
+          "id": "zb:306136",
+          "name": "莫雷拉",
+          "team": "AC米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260821230014_1165.png?v=1.0",
+          "sourceRank": 31,
+          "goals": 4,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.67
+        },
+        {
+          "id": "zb:9732",
+          "name": "图拉姆",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052731_8461.png?v=1.0",
+          "sourceRank": 4,
+          "goals": 10,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.64
+        },
+        {
+          "id": "zb:92010",
+          "name": "卡普里莱",
+          "team": "卡利亚里",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922211917_3380.png?v=1.0",
+          "sourceRank": 4,
+          "rating": 7.63,
+          "apps": null
+        },
+        {
+          "id": "zb:155058",
+          "name": "苏莱",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151608_5628.png?v=1.0",
+          "sourceRank": 19,
+          "goals": 5,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.63
+        },
+        {
+          "id": "zb:7977",
+          "name": "扎卡尼",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022529_2949.png?v=1.0",
+          "sourceRank": 25,
+          "goals": 5,
+          "apps": null,
+          "assists": 7,
+          "rating": 7.6
+        },
+        {
+          "id": "zb:92722",
+          "name": "马伦",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151546_9575.png?v=1.0",
+          "sourceRank": 1,
+          "goals": 14,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.59
+        },
+        {
+          "id": "zb:7770",
+          "name": "迪巴拉",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151806_1639.png?v=1.0",
+          "sourceRank": 21,
+          "assists": 4,
+          "apps": null,
+          "rating": 7.57
+        },
+        {
+          "id": "zb:125535",
+          "name": "卡洛",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006225959_2917.png?v=1.0",
+          "sourceRank": 23,
+          "goals": 5,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.54
+        },
+        {
+          "id": "zb:9933",
+          "name": "拉比奥",
+          "team": "AC米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907193750_9671.png?v=1.0",
+          "sourceRank": 13,
+          "goals": 6,
+          "apps": null,
+          "assists": 6,
+          "rating": 7.53
+        },
+        {
+          "id": "zb:100220",
+          "name": "瓦尼亚",
+          "team": "那不勒斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916204246_6753.png?v=1.0",
+          "sourceRank": 12,
+          "rating": 7.51,
+          "apps": null
+        },
+        {
+          "id": "zb:55314",
+          "name": "穆里奇",
+          "team": "萨索洛",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006134459_540.png?v=1.0",
+          "sourceRank": 13,
+          "rating": 7.51,
+          "apps": null
+        },
+        {
+          "id": "zb:526138",
+          "name": "拉蒙",
+          "team": "科莫",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260912222728_2245.png?v=1.0",
+          "sourceRank": 33,
+          "goals": 4,
+          "apps": null,
+          "rating": 7.51
+        },
+        {
+          "id": "zb:156238",
+          "name": "伊萨克森",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022535_5652.png?v=1.0",
+          "sourceRank": 15,
+          "goals": 6,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.48
+        },
+        {
+          "id": "zb:91124",
+          "name": "扎莱夫斯基",
+          "team": "亚特兰大",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004081741_4011.png?v=1.0",
+          "sourceRank": 1,
+          "assists": 8,
+          "apps": null,
+          "rating": 7.41,
+          "goals": 1
+        },
+        {
+          "id": "zb:96752",
+          "name": "克尔斯托维奇",
+          "team": "亚特兰大",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004081800_2006.png?v=1.0",
+          "sourceRank": 3,
+          "goals": 11,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.41
+        },
+        {
+          "id": "zb:3485",
+          "name": "普利西奇",
+          "team": "AC米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907193741_1247.png?v=1.0",
+          "sourceRank": 7,
+          "goals": 7,
+          "apps": null,
+          "rating": 7.41,
+          "assists": 1
+        },
+        {
+          "id": "zb:7927",
+          "name": "克里斯坦特",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151412_6413.png?v=1.0",
+          "sourceRank": 18,
+          "rating": 7.39,
+          "apps": null,
+          "goals": 1,
+          "assists": 2
+        },
+        {
+          "id": "zb:144973",
+          "name": "坎比亚吉",
+          "team": "博洛尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260917000441_4845.png?v=1.0",
+          "sourceRank": 33,
+          "assists": 3,
+          "apps": null,
+          "rating": 7.34
+        },
+        {
+          "id": "zb:260107",
+          "name": "帕斯",
+          "team": "科莫",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260912222815_5539.png?v=1.0",
+          "sourceRank": 20,
+          "goals": 5,
+          "apps": null,
+          "assists": 5,
+          "rating": 7.33
+        },
+        {
+          "id": "zb:97221",
+          "name": "奥古斯托",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052846_792.png?v=1.0",
+          "sourceRank": 40,
+          "assists": 2,
+          "apps": null,
+          "rating": 7.31,
+          "goals": 2
+        },
+        {
+          "id": "zb:104362",
+          "name": "刘易斯·弗格森",
+          "team": "博洛尼亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916235847_9617.png?v=1.0",
+          "sourceRank": 22,
+          "rating": 7.29,
+          "apps": null,
+          "goals": 1
+        },
+        {
+          "id": "zb:5965",
+          "name": "道格拉斯·路易斯",
+          "team": "尤文图斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908232044_9204.png?v=1.0",
+          "sourceRank": 51,
+          "assists": 2,
+          "apps": null,
+          "rating": 7.29,
+          "goals": 1
+        },
+        {
+          "id": "zb:136970",
+          "name": "希拉",
+          "team": "AC米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260907193947_2191.png?v=1.0",
+          "sourceRank": 24,
+          "rating": 7.28,
+          "apps": null,
+          "goals": 1
+        },
+        {
+          "id": "zb:2085",
+          "name": "德布劳内",
+          "team": "那不勒斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916204033_8793.png?v=1.0",
+          "sourceRank": 34,
+          "goals": 4,
+          "apps": null,
+          "assists": 2,
+          "rating": 7.28
+        },
+        {
+          "id": "zb:7953",
+          "name": "巴雷拉",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052827_6475.png?v=1.0",
+          "sourceRank": 26,
+          "goals": 4,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.27
+        },
+        {
+          "id": "zb:218374",
+          "name": "苏契奇",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052724_6832.png?v=1.0",
+          "sourceRank": 27,
+          "rating": 7.27,
+          "apps": null,
+          "goals": 3
+        },
+        {
+          "id": "zb:689016",
+          "name": "瓦雷拉",
+          "team": "蒙扎",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261002171812_7632.png?v=1.0",
+          "sourceRank": 2,
+          "goals": 13,
+          "apps": null,
+          "rating": 7.26,
+          "assists": 1
+        },
+        {
+          "id": "zb:60413",
+          "name": "厄斯蒂高",
+          "team": "热那亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003195842_9517.png?v=1.0",
+          "sourceRank": 29,
+          "rating": 7.26,
+          "apps": null
+        },
+        {
+          "id": "zb:92068",
+          "name": "梅西亚斯",
+          "team": "热那亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003195900_6709.png?v=1.0",
+          "sourceRank": 39,
+          "goals": 3,
+          "apps": null,
+          "rating": 7.26,
+          "assists": 1
+        },
+        {
+          "id": "zb:98285",
+          "name": "诺阿·朗",
+          "team": "那不勒斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916204321_905.png?v=1.0",
+          "sourceRank": 48,
+          "assists": 2,
+          "apps": null,
+          "rating": 7.26,
+          "goals": 1
+        },
+        {
+          "id": "zb:510567",
+          "name": "克韦纳泽",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006230020_5905.png?v=1.0",
+          "sourceRank": 49,
+          "goals": 3,
+          "apps": null,
+          "assists": 4,
+          "rating": 7.26
+        },
+        {
+          "id": "zb:45889",
+          "name": "麦克托米奈",
+          "team": "那不勒斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260916204015_3494.png?v=1.0",
+          "sourceRank": 18,
+          "goals": 5,
+          "apps": null,
+          "rating": 7.25
+        },
+        {
+          "id": "zb:95932",
+          "name": "塔瓦雷斯",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022558_6327.png?v=1.0",
+          "sourceRank": 19,
+          "assists": 4,
+          "apps": null,
+          "rating": 7.25,
+          "goals": 1
+        },
+        {
+          "id": "zb:8533",
+          "name": "埃尔莫索",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151814_3447.png?v=1.0",
+          "sourceRank": 35,
+          "rating": 7.24,
+          "apps": null,
+          "goals": 2
+        },
+        {
+          "id": "zb:149284",
+          "name": "泰勒",
+          "team": "拉齐奥",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022622_9143.png?v=1.0",
+          "sourceRank": 36,
+          "rating": 7.23,
+          "apps": null,
+          "goals": 2,
+          "assists": 2
+        },
+        {
+          "id": "zb:158860",
+          "name": "瓦列里",
+          "team": "帕尔马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006140346_6567.png?v=1.0",
+          "sourceRank": 37,
+          "rating": 7.23,
+          "apps": null,
+          "goals": 1,
+          "assists": 1
+        },
+        {
+          "id": "zb:43814",
+          "name": "阿坎吉",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052832_8638.png?v=1.0",
+          "sourceRank": 38,
+          "rating": 7.23,
+          "apps": null,
+          "assists": 1
+        },
+        {
+          "id": "zb:198273",
+          "name": "迪乌夫",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052801_9552.png?v=1.0",
+          "sourceRank": 6,
+          "assists": 5,
+          "apps": null,
+          "rating": 7.22
+        },
+        {
+          "id": "zb:667854",
+          "name": "盖杰米斯",
+          "team": "弗洛西诺内",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261006225918_5737.png?v=1.0",
+          "sourceRank": 51,
+          "goals": 3,
+          "apps": null,
+          "assists": 5,
+          "rating": 7.21
+        },
+        {
+          "id": "zb:511800",
+          "name": "海尼奥特",
+          "team": "威尼斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003184415_5378.png?v=1.0",
+          "sourceRank": 29,
+          "assists": 3,
+          "apps": null,
+          "rating": 7.2,
+          "goals": 2
+        },
+        {
+          "id": "zb:95913",
+          "name": "斯维拉尔",
+          "team": "罗马",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911151344_8738.png?v=1.0",
+          "sourceRank": 41,
+          "rating": 7.2,
+          "apps": null
+        },
+        {
+          "id": "zb:91252",
+          "name": "菲利普·斯坦科维奇",
+          "team": "威尼斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003183915_5358.png?v=1.0",
+          "sourceRank": 43,
+          "rating": 7.2,
+          "apps": null
+        },
+        {
+          "id": "zb:100013",
+          "name": "德凯特拉雷",
+          "team": "亚特兰大",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004081626_2430.png?v=1.0",
+          "sourceRank": 41,
+          "goals": 3,
+          "apps": null,
+          "assists": 3,
+          "rating": 7.19
+        },
+        {
+          "id": "zb:55073",
+          "name": "H·特拉奥雷",
+          "team": "热那亚",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261003200025_5199.png?v=1.0",
+          "sourceRank": 44,
+          "rating": 7.19,
+          "apps": null,
+          "goals": 1,
+          "assists": 2
+        },
+        {
+          "id": "zb:119606",
+          "name": "查洛巴",
+          "team": "科莫",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260912223148_6694.png?v=1.0",
+          "sourceRank": 46,
+          "rating": 7.19,
+          "apps": null
+        },
+        {
+          "id": "zb:54704",
+          "name": "布雷默",
+          "team": "尤文图斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908231945_2428.png?v=1.0",
+          "sourceRank": 38,
+          "goals": 3,
+          "apps": null,
+          "rating": 7.18,
+          "assists": 1
+        },
+        {
+          "id": "zb:98292",
+          "name": "库普梅纳斯",
+          "team": "尤文图斯",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908232017_8043.png?v=1.0",
+          "sourceRank": 48,
+          "rating": 7.17,
+          "apps": null,
+          "goals": 2,
+          "assists": 1
+        },
+        {
+          "id": "zb:54522",
+          "name": "迪马尔科",
+          "team": "国际米兰",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260911052859_9227.png?v=1.0",
+          "sourceRank": 5,
+          "assists": 5,
+          "apps": null,
+          "rating": 7.16
+        },
+        {
+          "id": "zb:66271",
+          "name": "卡内塞基",
+          "team": "亚特兰大",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261004081701_598.png?v=1.0",
+          "sourceRank": 49,
+          "rating": 7.16,
+          "apps": null
+        }
+      ],
+      "category": "rating",
+      "ok": true,
+      "leagueId": "ita.1",
+      "leagueName": "意甲",
+      "season": "2026",
+      "seasonLabel": "2026-27",
+      "source": "直播吧",
+      "updatedAt": "2026-12-24T14:15:19.126Z"
+    }
+  },
+  "standings": {
+    "rows": [
+      {
+        "id": "zb:570",
+        "rank": 1,
+        "team": "拉齐奥",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laqiao_136891.png",
+        "played": 16,
+        "win": 13,
+        "draw": 3,
+        "loss": 0,
+        "gf": 40,
+        "ga": 15,
+        "gd": 25,
+        "points": 42,
+        "zone": "z-cl"
+      },
+      {
+        "id": "zb:224",
+        "rank": 2,
+        "team": "国际米兰",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_guojimilan_127675.png",
+        "played": 16,
+        "win": 11,
+        "draw": 4,
+        "loss": 1,
+        "gf": 48,
+        "ga": 25,
+        "gd": 23,
+        "points": 37,
+        "zone": "z-cl"
+      },
+      {
+        "id": "zb:221",
+        "rank": 3,
+        "team": "AC米兰",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_ACmilan_939678.png",
+        "played": 16,
+        "win": 10,
+        "draw": 5,
+        "loss": 1,
+        "gf": 32,
+        "ga": 16,
+        "gd": 16,
+        "points": 35,
+        "zone": "z-cl"
+      },
+      {
+        "id": "zb:569",
+        "rank": 4,
+        "team": "罗马",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_luoma_450609.png",
+        "played": 16,
+        "win": 10,
+        "draw": 3,
+        "loss": 3,
+        "gf": 41,
+        "ga": 17,
+        "gd": 24,
+        "points": 33,
+        "zone": "z-cl"
+      },
+      {
+        "id": "zb:10780",
+        "rank": 5,
+        "team": "科莫",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kemo_108234.png",
+        "played": 16,
+        "win": 10,
+        "draw": 3,
+        "loss": 3,
+        "gf": 26,
+        "ga": 14,
+        "gd": 12,
+        "points": 33,
+        "zone": "z-el"
+      },
+      {
+        "id": "zb:567",
+        "rank": 6,
+        "team": "尤文图斯",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_youwentusi_170832.png",
+        "played": 16,
+        "win": 8,
+        "draw": 3,
+        "loss": 5,
+        "gf": 27,
+        "ga": 17,
+        "gd": 10,
+        "points": 27,
+        "zone": "z-el"
+      },
+      {
+        "id": "zb:503",
+        "rank": 7,
+        "team": "弗洛西诺内",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fuluoxinuonei_341148.png",
+        "played": 16,
+        "win": 8,
+        "draw": 3,
+        "loss": 5,
+        "gf": 37,
+        "ga": 32,
+        "gd": 5,
+        "points": 27,
+        "zone": ""
+      },
+      {
+        "id": "zb:575",
+        "rank": 8,
+        "team": "博洛尼亚",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_boluoniya_355597.png",
+        "played": 16,
+        "win": 7,
+        "draw": 4,
+        "loss": 5,
+        "gf": 22,
+        "ga": 18,
+        "gd": 4,
+        "points": 25,
+        "zone": ""
+      },
+      {
+        "id": "zb:572",
+        "rank": 9,
+        "team": "亚特兰大",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yatelanda_341025.png",
+        "played": 16,
+        "win": 6,
+        "draw": 5,
+        "loss": 5,
+        "gf": 30,
+        "ga": 29,
+        "gd": 1,
+        "points": 23,
+        "zone": ""
+      },
+      {
+        "id": "zb:568",
+        "rank": 10,
+        "team": "那不勒斯",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_nabulesi_385054.png",
+        "played": 16,
+        "win": 5,
+        "draw": 6,
+        "loss": 5,
+        "gf": 22,
+        "ga": 18,
+        "gd": 4,
+        "points": 21,
+        "zone": ""
+      },
+      {
+        "id": "zb:308",
+        "rank": 11,
+        "team": "都灵",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duling_961591.png",
+        "played": 16,
+        "win": 5,
+        "draw": 4,
+        "loss": 7,
+        "gf": 22,
+        "ga": 25,
+        "gd": -3,
+        "points": 19,
+        "zone": ""
+      },
+      {
+        "id": "zb:459",
+        "rank": 12,
+        "team": "蒙扎",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_mengzha_598445.png",
+        "played": 16,
+        "win": 6,
+        "draw": 1,
+        "loss": 9,
+        "gf": 26,
+        "ga": 31,
+        "gd": -5,
+        "points": 19,
+        "zone": ""
+      },
+      {
+        "id": "zb:576",
+        "rank": 13,
+        "team": "卡利亚里",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kaliyali_741269.png",
+        "played": 16,
+        "win": 5,
+        "draw": 2,
+        "loss": 9,
+        "gf": 11,
+        "ga": 22,
+        "gd": -11,
+        "points": 17,
+        "zone": ""
+      },
+      {
+        "id": "zb:333",
+        "rank": 14,
+        "team": "热那亚",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_renaya_795987.png",
+        "played": 16,
+        "win": 5,
+        "draw": 2,
+        "loss": 9,
+        "gf": 15,
+        "ga": 27,
+        "gd": -12,
+        "points": 17,
+        "zone": ""
+      },
+      {
+        "id": "zb:574",
+        "rank": 15,
+        "team": "萨索洛",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_sasuoluo_007301.png",
+        "played": 16,
+        "win": 4,
+        "draw": 3,
+        "loss": 9,
+        "gf": 22,
+        "ga": 34,
+        "gd": -12,
+        "points": 15,
+        "zone": ""
+      },
+      {
+        "id": "zb:707",
+        "rank": 16,
+        "team": "莱切",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiqie_909519.png",
+        "played": 16,
+        "win": 4,
+        "draw": 1,
+        "loss": 11,
+        "gf": 15,
+        "ga": 33,
+        "gd": -18,
+        "points": 13,
+        "zone": ""
+      },
+      {
+        "id": "zb:571",
+        "rank": 17,
+        "team": "佛罗伦萨",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_foluolunsa_105355.png",
+        "played": 16,
+        "win": 3,
+        "draw": 3,
+        "loss": 10,
+        "gf": 21,
+        "ga": 34,
+        "gd": -13,
+        "points": 12,
+        "zone": ""
+      },
+      {
+        "id": "zb:343",
+        "rank": 18,
+        "team": "乌迪内斯",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_wudineisi_561175.png",
+        "played": 16,
+        "win": 3,
+        "draw": 3,
+        "loss": 10,
+        "gf": 18,
+        "ga": 33,
+        "gd": -15,
+        "points": 12,
+        "zone": "z-re"
+      },
+      {
+        "id": "zb:523",
+        "rank": 19,
+        "team": "威尼斯",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weinisi_708816.png",
+        "played": 16,
+        "win": 3,
+        "draw": 2,
+        "loss": 11,
+        "gf": 11,
+        "ga": 28,
+        "gd": -17,
+        "points": 11,
+        "zone": "z-re"
+      },
+      {
+        "id": "zb:507",
+        "rank": 20,
+        "team": "帕尔马",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_paerma_269562.png",
+        "played": 16,
+        "win": 3,
+        "draw": 2,
+        "loss": 11,
+        "gf": 12,
+        "ga": 30,
+        "gd": -18,
+        "points": 11,
+        "zone": "z-re"
+      }
+    ],
+    "zoneLabels": {
+      "z-cl": "欧冠区",
+      "z-el": "欧联区",
+      "z-re": "降级区"
+    },
+    "ok": true,
+    "leagueId": "ita.1",
+    "leagueName": "意甲",
+    "season": "2026",
+    "seasonLabel": "2026-27",
+    "source": "直播吧",
+    "updatedAt": "2026-12-24T14:15:19.061Z"
+  },
+  "matches": {
+    "events": [
+      {
+        "id": "zb:2057510",
+        "leagueId": "ita.1",
+        "date": "2026-11-30T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:707",
+          "name": "莱切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiqie_909519.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:572",
+          "name": "亚特兰大",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yatelanda_341025.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2057505",
+        "leagueId": "ita.1",
+        "date": "2026-11-30T19:45:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:576",
+          "name": "卡利亚里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kaliyali_741269.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:221",
+          "name": "AC米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_ACmilan_939678.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2057514",
+        "leagueId": "ita.1",
+        "date": "2026-12-04T19:45:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:575",
+          "name": "博洛尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_boluoniya_355597.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:569",
+          "name": "罗马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_luoma_450609.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2057520",
+        "leagueId": "ita.1",
+        "date": "2026-12-05T14:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:459",
+          "name": "蒙扎",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_mengzha_598445.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:10780",
+          "name": "科莫",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kemo_108234.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2057519",
+        "leagueId": "ita.1",
+        "date": "2026-12-05T17:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:503",
+          "name": "弗洛西诺内",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fuluoxinuonei_341148.png",
+          "score": 4
+        },
+        "away": {
+          "id": "zb:224",
+          "name": "国际米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_guojimilan_127675.png",
+          "score": 4
+        }
+      },
+      {
+        "id": "zb:2057516",
+        "leagueId": "ita.1",
+        "date": "2026-12-05T19:45:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:568",
+          "name": "那不勒斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_nabulesi_385054.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:707",
+          "name": "莱切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiqie_909519.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2057521",
+        "leagueId": "ita.1",
+        "date": "2026-12-06T11:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:333",
+          "name": "热那亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_renaya_795987.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:308",
+          "name": "都灵",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duling_961591.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2057522",
+        "leagueId": "ita.1",
+        "date": "2026-12-06T14:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:570",
+          "name": "拉齐奥",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laqiao_136891.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:572",
+          "name": "亚特兰大",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yatelanda_341025.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2057523",
+        "leagueId": "ita.1",
+        "date": "2026-12-06T17:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:567",
+          "name": "尤文图斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_youwentusi_170832.png",
+          "score": 4
+        },
+        "away": {
+          "id": "zb:343",
+          "name": "乌迪内斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_wudineisi_561175.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2057515",
+        "leagueId": "ita.1",
+        "date": "2026-12-06T19:45:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:221",
+          "name": "AC米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_ACmilan_939678.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:507",
+          "name": "帕尔马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_paerma_269562.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2057517",
+        "leagueId": "ita.1",
+        "date": "2026-12-07T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:523",
+          "name": "威尼斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weinisi_708816.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:574",
+          "name": "萨索洛",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_sasuoluo_007301.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2057518",
+        "leagueId": "ita.1",
+        "date": "2026-12-07T19:45:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:571",
+          "name": "佛罗伦萨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_foluolunsa_105355.png",
+          "score": 3
+        },
+        "away": {
+          "id": "zb:576",
+          "name": "卡利亚里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kaliyali_741269.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2057524",
+        "leagueId": "ita.1",
+        "date": "2026-12-11T19:45:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:343",
+          "name": "乌迪内斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_wudineisi_561175.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:503",
+          "name": "弗洛西诺内",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fuluoxinuonei_341148.png",
+          "score": 3
+        }
+      },
+      {
+        "id": "zb:2057530",
+        "leagueId": "ita.1",
+        "date": "2026-12-12T14:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:576",
+          "name": "卡利亚里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kaliyali_741269.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:523",
+          "name": "威尼斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weinisi_708816.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2057526",
+        "leagueId": "ita.1",
+        "date": "2026-12-12T17:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:707",
+          "name": "莱切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiqie_909519.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:574",
+          "name": "萨索洛",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_sasuoluo_007301.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2057528",
+        "leagueId": "ita.1",
+        "date": "2026-12-12T19:45:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:10780",
+          "name": "科莫",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kemo_108234.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:575",
+          "name": "博洛尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_boluoniya_355597.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2057532",
+        "leagueId": "ita.1",
+        "date": "2026-12-13T11:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:570",
+          "name": "拉齐奥",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laqiao_136891.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:569",
+          "name": "罗马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_luoma_450609.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2057525",
+        "leagueId": "ita.1",
+        "date": "2026-12-13T14:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:224",
+          "name": "国际米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_guojimilan_127675.png",
+          "score": 3
+        },
+        "away": {
+          "id": "zb:308",
+          "name": "都灵",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duling_961591.png",
+          "score": 3
+        }
+      },
+      {
+        "id": "zb:2057533",
+        "leagueId": "ita.1",
+        "date": "2026-12-13T17:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:507",
+          "name": "帕尔马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_paerma_269562.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:571",
+          "name": "佛罗伦萨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_foluolunsa_105355.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2057527",
+        "leagueId": "ita.1",
+        "date": "2026-12-13T19:45:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:568",
+          "name": "那不勒斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_nabulesi_385054.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:221",
+          "name": "AC米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_ACmilan_939678.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2057531",
+        "leagueId": "ita.1",
+        "date": "2026-12-14T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:572",
+          "name": "亚特兰大",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yatelanda_341025.png",
+          "score": 3
+        },
+        "away": {
+          "id": "zb:333",
+          "name": "热那亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_renaya_795987.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2057529",
+        "leagueId": "ita.1",
+        "date": "2026-12-14T19:45:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:567",
+          "name": "尤文图斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_youwentusi_170832.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:459",
+          "name": "蒙扎",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_mengzha_598445.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2057537",
+        "leagueId": "ita.1",
+        "date": "2026-12-18T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:503",
+          "name": "弗洛西诺内",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fuluoxinuonei_341148.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:570",
+          "name": "拉齐奥",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laqiao_136891.png",
+          "score": 6
+        }
+      },
+      {
+        "id": "zb:2057534",
+        "leagueId": "ita.1",
+        "date": "2026-12-18T19:45:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:707",
+          "name": "莱切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiqie_909519.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:224",
+          "name": "国际米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_guojimilan_127675.png",
+          "score": 5
+        }
+      },
+      {
+        "id": "zb:2057536",
+        "leagueId": "ita.1",
+        "date": "2026-12-19T14:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:574",
+          "name": "萨索洛",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_sasuoluo_007301.png",
+          "score": 4
+        },
+        "away": {
+          "id": "zb:507",
+          "name": "帕尔马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_paerma_269562.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2057542",
+        "leagueId": "ita.1",
+        "date": "2026-12-19T17:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:221",
+          "name": "AC米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_ACmilan_939678.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:10780",
+          "name": "科莫",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kemo_108234.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2057543",
+        "leagueId": "ita.1",
+        "date": "2026-12-19T19:45:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:569",
+          "name": "罗马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_luoma_450609.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:567",
+          "name": "尤文图斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_youwentusi_170832.png",
+          "score": 3
+        }
+      },
+      {
+        "id": "zb:2057535",
+        "leagueId": "ita.1",
+        "date": "2026-12-20T11:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:571",
+          "name": "佛罗伦萨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_foluolunsa_105355.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:575",
+          "name": "博洛尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_boluoniya_355597.png",
+          "score": 3
+        }
+      },
+      {
+        "id": "zb:2057538",
+        "leagueId": "ita.1",
+        "date": "2026-12-20T14:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:523",
+          "name": "威尼斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weinisi_708816.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:459",
+          "name": "蒙扎",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_mengzha_598445.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2057541",
+        "leagueId": "ita.1",
+        "date": "2026-12-20T14:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:308",
+          "name": "都灵",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duling_961591.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:576",
+          "name": "卡利亚里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kaliyali_741269.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2057540",
+        "leagueId": "ita.1",
+        "date": "2026-12-20T17:00:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:333",
+          "name": "热那亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_renaya_795987.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:343",
+          "name": "乌迪内斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_wudineisi_561175.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2057539",
+        "leagueId": "ita.1",
+        "date": "2026-12-20T19:45:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:572",
+          "name": "亚特兰大",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yatelanda_341025.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:568",
+          "name": "那不勒斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_nabulesi_385054.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2057555",
+        "leagueId": "ita.1",
+        "date": "2027-01-02T11:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:576",
+          "name": "卡利亚里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kaliyali_741269.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:333",
+          "name": "热那亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_renaya_795987.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057552",
+        "leagueId": "ita.1",
+        "date": "2027-01-02T14:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:571",
+          "name": "佛罗伦萨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_foluolunsa_105355.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:570",
+          "name": "拉齐奥",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laqiao_136891.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057550",
+        "leagueId": "ita.1",
+        "date": "2027-01-02T14:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:308",
+          "name": "都灵",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duling_961591.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:523",
+          "name": "威尼斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weinisi_708816.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057557",
+        "leagueId": "ita.1",
+        "date": "2027-01-02T17:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:569",
+          "name": "罗马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_luoma_450609.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:503",
+          "name": "弗洛西诺内",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fuluoxinuonei_341148.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057553",
+        "leagueId": "ita.1",
+        "date": "2027-01-02T19:45:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:459",
+          "name": "蒙扎",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_mengzha_598445.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:221",
+          "name": "AC米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_ACmilan_939678.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057556",
+        "leagueId": "ita.1",
+        "date": "2027-01-03T11:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:224",
+          "name": "国际米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_guojimilan_127675.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:574",
+          "name": "萨索洛",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_sasuoluo_007301.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057548",
+        "leagueId": "ita.1",
+        "date": "2027-01-03T14:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:343",
+          "name": "乌迪内斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_wudineisi_561175.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:572",
+          "name": "亚特兰大",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yatelanda_341025.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057551",
+        "leagueId": "ita.1",
+        "date": "2027-01-03T14:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:10780",
+          "name": "科莫",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kemo_108234.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:707",
+          "name": "莱切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiqie_909519.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057554",
+        "leagueId": "ita.1",
+        "date": "2027-01-03T17:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:507",
+          "name": "帕尔马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_paerma_269562.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:568",
+          "name": "那不勒斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_nabulesi_385054.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057549",
+        "leagueId": "ita.1",
+        "date": "2027-01-03T19:45:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:575",
+          "name": "博洛尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_boluoniya_355597.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:567",
+          "name": "尤文图斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_youwentusi_170832.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057563",
+        "leagueId": "ita.1",
+        "date": "2027-01-05T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:523",
+          "name": "威尼斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weinisi_708816.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:569",
+          "name": "罗马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_luoma_450609.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057566",
+        "leagueId": "ita.1",
+        "date": "2027-01-05T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:333",
+          "name": "热那亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_renaya_795987.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:459",
+          "name": "蒙扎",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_mengzha_598445.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057560",
+        "leagueId": "ita.1",
+        "date": "2027-01-05T19:45:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:221",
+          "name": "AC米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_ACmilan_939678.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:571",
+          "name": "佛罗伦萨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_foluolunsa_105355.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057564",
+        "leagueId": "ita.1",
+        "date": "2027-01-06T11:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:567",
+          "name": "尤文图斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_youwentusi_170832.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:308",
+          "name": "都灵",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duling_961591.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057558",
+        "leagueId": "ita.1",
+        "date": "2027-01-06T14:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:707",
+          "name": "莱切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiqie_909519.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:507",
+          "name": "帕尔马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_paerma_269562.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057562",
+        "leagueId": "ita.1",
+        "date": "2027-01-06T14:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:503",
+          "name": "弗洛西诺内",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fuluoxinuonei_341148.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:575",
+          "name": "博洛尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_boluoniya_355597.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057567",
+        "leagueId": "ita.1",
+        "date": "2027-01-06T17:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:572",
+          "name": "亚特兰大",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yatelanda_341025.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:10780",
+          "name": "科莫",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kemo_108234.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057561",
+        "leagueId": "ita.1",
+        "date": "2027-01-06T19:45:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:570",
+          "name": "拉齐奥",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laqiao_136891.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:224",
+          "name": "国际米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_guojimilan_127675.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057565",
+        "leagueId": "ita.1",
+        "date": "2027-01-07T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:574",
+          "name": "萨索洛",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_sasuoluo_007301.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:343",
+          "name": "乌迪内斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_wudineisi_561175.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057559",
+        "leagueId": "ita.1",
+        "date": "2027-01-07T19:45:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:568",
+          "name": "那不勒斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_nabulesi_385054.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:576",
+          "name": "卡利亚里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kaliyali_741269.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057571",
+        "leagueId": "ita.1",
+        "date": "2027-01-09T14:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:459",
+          "name": "蒙扎",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_mengzha_598445.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:503",
+          "name": "弗洛西诺内",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fuluoxinuonei_341148.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057577",
+        "leagueId": "ita.1",
+        "date": "2027-01-09T17:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:569",
+          "name": "罗马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_luoma_450609.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:221",
+          "name": "AC米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_ACmilan_939678.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057572",
+        "leagueId": "ita.1",
+        "date": "2027-01-09T19:45:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:575",
+          "name": "博洛尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_boluoniya_355597.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:333",
+          "name": "热那亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_renaya_795987.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057573",
+        "leagueId": "ita.1",
+        "date": "2027-01-10T11:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:10780",
+          "name": "科莫",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kemo_108234.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:570",
+          "name": "拉齐奥",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laqiao_136891.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057568",
+        "leagueId": "ita.1",
+        "date": "2027-01-10T14:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:507",
+          "name": "帕尔马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_paerma_269562.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:523",
+          "name": "威尼斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_weinisi_708816.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057569",
+        "leagueId": "ita.1",
+        "date": "2027-01-10T14:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:571",
+          "name": "佛罗伦萨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_foluolunsa_105355.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:707",
+          "name": "莱切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiqie_909519.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057574",
+        "leagueId": "ita.1",
+        "date": "2027-01-10T17:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:308",
+          "name": "都灵",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duling_961591.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:572",
+          "name": "亚特兰大",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yatelanda_341025.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057575",
+        "leagueId": "ita.1",
+        "date": "2027-01-10T19:45:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:224",
+          "name": "国际米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_guojimilan_127675.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:567",
+          "name": "尤文图斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_youwentusi_170832.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057570",
+        "leagueId": "ita.1",
+        "date": "2027-01-11T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:576",
+          "name": "卡利亚里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kaliyali_741269.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:574",
+          "name": "萨索洛",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_sasuoluo_007301.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057576",
+        "leagueId": "ita.1",
+        "date": "2027-01-11T19:45:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:343",
+          "name": "乌迪内斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_wudineisi_561175.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:568",
+          "name": "那不勒斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_nabulesi_385054.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057584",
+        "leagueId": "ita.1",
+        "date": "2027-01-15T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:507",
+          "name": "帕尔马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_paerma_269562.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:224",
+          "name": "国际米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_guojimilan_127675.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057585",
+        "leagueId": "ita.1",
+        "date": "2027-01-15T19:45:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:572",
+          "name": "亚特兰大",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yatelanda_341025.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:569",
+          "name": "罗马",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_luoma_450609.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057582",
+        "leagueId": "ita.1",
+        "date": "2027-01-16T14:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:576",
+          "name": "卡利亚里",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kaliyali_741269.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:10780",
+          "name": "科莫",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kemo_108234.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057586",
+        "leagueId": "ita.1",
+        "date": "2027-01-16T17:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:570",
+          "name": "拉齐奥",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laqiao_136891.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:575",
+          "name": "博洛尼亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_boluoniya_355597.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057579",
+        "leagueId": "ita.1",
+        "date": "2027-01-16T19:45:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:568",
+          "name": "那不勒斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_nabulesi_385054.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:571",
+          "name": "佛罗伦萨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_foluolunsa_105355.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057580",
+        "leagueId": "ita.1",
+        "date": "2027-01-17T11:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:707",
+          "name": "莱切",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_laiqie_909519.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:343",
+          "name": "乌迪内斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_wudineisi_561175.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057578",
+        "leagueId": "ita.1",
+        "date": "2027-01-17T14:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:574",
+          "name": "萨索洛",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_sasuoluo_007301.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:459",
+          "name": "蒙扎",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_mengzha_598445.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057583",
+        "leagueId": "ita.1",
+        "date": "2027-01-17T17:00:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:221",
+          "name": "AC米兰",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_ACmilan_939678.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:308",
+          "name": "都灵",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duling_961591.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2057581",
+        "leagueId": "ita.1",
+        "date": "2027-01-17T19:45:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:567",
+          "name": "尤文图斯",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_youwentusi_170832.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:333",
+          "name": "热那亚",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_renaya_795987.png",
+          "score": null
+        }
+      }
+    ],
+    "fullSeason": false,
+    "ok": true,
+    "leagueId": "ita.1",
+    "leagueName": "意甲",
+    "season": "2026",
+    "seasonLabel": "2026-27",
+    "source": "直播吧",
+    "updatedAt": "2026-12-24T14:15:19.095Z",
+    "coverageFrom": "2026-11-30",
+    "coverageTo": "2027-01-17",
+    "center": "2026-12-24"
+  }
+}

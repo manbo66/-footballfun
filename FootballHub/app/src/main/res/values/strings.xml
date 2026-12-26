@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">球迷</string>
+    <string name="no_browser">未找到可打开此链接的浏览器</string>
+    <string name="retry">页面已暂停，点此重新加载</string>
+</resources>

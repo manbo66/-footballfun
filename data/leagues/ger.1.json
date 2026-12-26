@@ -1,0 +1,3094 @@
+{
+  "season": "2026",
+  "players": {
+    "goals": {
+      "players": [
+        {
+          "id": "zb:7838",
+          "name": "希克",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921050417_8409.png?v=1.0",
+          "sourceRank": 1,
+          "goals": 14,
+          "apps": 13,
+          "assists": 2,
+          "rating": 7.27
+        },
+        {
+          "id": "zb:9009",
+          "name": "菲尔克鲁格",
+          "team": "不莱梅",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922054825_9180.png?v=1.0",
+          "sourceRank": 2,
+          "goals": 11,
+          "apps": null,
+          "rating": 7.28
+        },
+        {
+          "id": "zb:151157",
+          "name": "蒂茨",
+          "team": "美因茨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922032823_8742.png?v=1.0",
+          "sourceRank": 3,
+          "goals": 9,
+          "apps": null
+        },
+        {
+          "id": "zb:189918",
+          "name": "马塔诺维奇",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054445_427.png?v=1.0",
+          "sourceRank": 4,
+          "goals": 8,
+          "apps": null,
+          "rating": 7.39
+        },
+        {
+          "id": "zb:732967",
+          "name": "埃布努塔利布",
+          "team": "法兰克福",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260923142638_279.png?v=1.0",
+          "sourceRank": 5,
+          "goals": 8,
+          "apps": 14,
+          "assists": 2
+        },
+        {
+          "id": "zb:8975",
+          "name": "格雷戈里奇",
+          "team": "奥格斯堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930103755_5186.png?v=1.0",
+          "sourceRank": 6,
+          "goals": 8,
+          "apps": null
+        },
+        {
+          "id": "zb:9937",
+          "name": "恩昆库",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915063335_8495.png?v=1.0",
+          "sourceRank": 7,
+          "goals": 8,
+          "apps": 12,
+          "assists": 3,
+          "rating": 7.39
+        },
+        {
+          "id": "zb:76163",
+          "name": "恩梅查",
+          "team": "多特蒙德",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022129_1024.png?v=1.0",
+          "sourceRank": 8,
+          "goals": 7,
+          "apps": null,
+          "rating": 7.77
+        },
+        {
+          "id": "zb:157497",
+          "name": "奥利塞",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230612_9219.png?v=1.0",
+          "sourceRank": 9,
+          "goals": 7,
+          "apps": 12,
+          "assists": 3,
+          "rating": 8.03
+        },
+        {
+          "id": "zb:628057",
+          "name": "铃木唯人",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054324_1482.png?v=1.0",
+          "sourceRank": 10,
+          "goals": 7,
+          "apps": null,
+          "rating": 7.27
+        },
+        {
+          "id": "zb:782285",
+          "name": "马拉",
+          "team": "科隆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260928131324_6129.png?v=1.0",
+          "sourceRank": 11,
+          "goals": 7,
+          "apps": 13,
+          "assists": 3
+        },
+        {
+          "id": "zb:55547",
+          "name": "伯卡特",
+          "team": "法兰克福",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261005013949_5944.png?v=1.0",
+          "sourceRank": 12,
+          "goals": 6,
+          "apps": 14,
+          "assists": 2
+        },
+        {
+          "id": "zb:505985",
+          "name": "罗慕洛",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915063526_6679.png?v=1.0",
+          "sourceRank": 13,
+          "goals": 6,
+          "apps": null
+        },
+        {
+          "id": "zb:8356",
+          "name": "吉拉西",
+          "team": "多特蒙德",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909021659_6990.png?v=1.0",
+          "sourceRank": 14,
+          "goals": 5,
+          "apps": 12,
+          "assists": 2
+        },
+        {
+          "id": "zb:56498",
+          "name": "德米罗维奇",
+          "team": "斯图加特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922043650_1475.png?v=1.0",
+          "sourceRank": 15,
+          "goals": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:92639",
+          "name": "路易斯·迪亚斯",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230606_5640.png?v=1.0",
+          "sourceRank": 16,
+          "goals": 5,
+          "apps": null,
+          "rating": 7.47
+        },
+        {
+          "id": "zb:196109",
+          "name": "克拉滕马赫",
+          "team": "埃尔沃斯贝格",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930111627_4519.png?v=1.0",
+          "sourceRank": 17,
+          "goals": 5,
+          "apps": 14,
+          "assists": 2
+        },
+        {
+          "id": "zb:196161",
+          "name": "马里诺",
+          "team": "帕德博恩",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260923200602_4988.png?v=1.0",
+          "sourceRank": 18,
+          "goals": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:510578",
+          "name": "达吉姆",
+          "team": "霍芬海姆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260925021851_1787.png?v=1.0",
+          "sourceRank": 19,
+          "goals": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:524932",
+          "name": "奥耶卡",
+          "team": "埃尔沃斯贝格",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930114030_4879.png?v=1.0",
+          "sourceRank": 20,
+          "goals": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:623288",
+          "name": "莫雷拉",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921050314_7143.png?v=1.0",
+          "sourceRank": 21,
+          "goals": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:104232",
+          "name": "赫洛热克",
+          "team": "霍芬海姆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260925021703_2753.png?v=1.0",
+          "sourceRank": 22,
+          "goals": 5,
+          "apps": null
+        },
+        {
+          "id": "zb:232611",
+          "name": "努萨",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915061943_9610.png?v=1.0",
+          "sourceRank": 23,
+          "goals": 5,
+          "apps": 14,
+          "assists": 8,
+          "rating": 7.79
+        },
+        {
+          "id": "zb:8836",
+          "name": "于帕梅卡诺",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230431_3582.png?v=1.0",
+          "sourceRank": 24,
+          "goals": 4,
+          "apps": null,
+          "rating": 7.4
+        },
+        {
+          "id": "zb:54863",
+          "name": "卡西",
+          "team": "美因茨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922033649_3509.png?v=1.0",
+          "sourceRank": 25,
+          "goals": 4,
+          "apps": 13,
+          "assists": 3,
+          "rating": 7.35
+        },
+        {
+          "id": "zb:60690",
+          "name": "鲍姆加特纳",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915062610_1423.png?v=1.0",
+          "sourceRank": 26,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:88842",
+          "name": "比尔特",
+          "team": "科隆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260928131449_9004.png?v=1.0",
+          "sourceRank": 27,
+          "goals": 4,
+          "apps": null,
+          "rating": 7.22
+        },
+        {
+          "id": "zb:95873",
+          "name": "法比奥·席尔瓦",
+          "team": "多特蒙德",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909021748_5230.png?v=1.0",
+          "sourceRank": 28,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:113224",
+          "name": "泰格斯",
+          "team": "帕德博恩",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260923200418_9692.png?v=1.0",
+          "sourceRank": 29,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:153522",
+          "name": "丁克奇",
+          "team": "不莱梅",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922055455_2353.png?v=1.0",
+          "sourceRank": 30,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:627043",
+          "name": "富特克",
+          "team": "埃尔沃斯贝格",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930111814_2533.png?v=1.0",
+          "sourceRank": 31,
+          "goals": 4,
+          "apps": 11,
+          "assists": 3
+        },
+        {
+          "id": "zb:800873",
+          "name": "莫希亚",
+          "team": "门兴",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909055027_6521.png?v=1.0",
+          "sourceRank": 32,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:1625",
+          "name": "凯恩",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230532_848.png?v=1.0",
+          "sourceRank": 33,
+          "goals": 4,
+          "apps": 10,
+          "assists": 8,
+          "rating": 7.38
+        },
+        {
+          "id": "zb:5198",
+          "name": "埃格施泰因",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/sq/20220318152856_4376.png?v=1.0",
+          "sourceRank": 34,
+          "goals": 4,
+          "apps": null
+        },
+        {
+          "id": "zb:156096",
+          "name": "法比安·里德",
+          "team": "奥格斯堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930110130_8212.png?v=1.0",
+          "sourceRank": 35,
+          "goals": 4,
+          "apps": 14,
+          "assists": 6,
+          "rating": 7.44
+        },
+        {
+          "id": "zb:4771",
+          "name": "哈贝勒",
+          "team": "柏林联合",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250821181305_7294.png?v=1.0",
+          "sourceRank": 36,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:8802",
+          "name": "米特尔施塔特",
+          "team": "斯图加特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922043457_1761.png?v=1.0",
+          "sourceRank": 37,
+          "goals": 3,
+          "apps": null,
+          "rating": 8.03
+        },
+        {
+          "id": "zb:52035",
+          "name": "巴库",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915062913_3743.png?v=1.0",
+          "sourceRank": 38,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:66024",
+          "name": "费尔豪尔",
+          "team": "奥格斯堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930104357_2037.png?v=1.0",
+          "sourceRank": 39,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:99876",
+          "name": "斯卡利",
+          "team": "门兴",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909055005_7696.png?v=1.0",
+          "sourceRank": 40,
+          "goals": 3,
+          "apps": 14,
+          "assists": 2
+        },
+        {
+          "id": "zb:104383",
+          "name": "穆海姆",
+          "team": "汉堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930094949_5634.png?v=1.0",
+          "sourceRank": 41,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:145301",
+          "name": "佩特科夫",
+          "team": "埃尔沃斯贝格",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930113438_3384.png?v=1.0",
+          "sourceRank": 42,
+          "goals": 3,
+          "apps": 14,
+          "assists": 4,
+          "rating": 7.36
+        },
+        {
+          "id": "zb:153956",
+          "name": "赖茨",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915062920_7302.png?v=1.0",
+          "sourceRank": 43,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:165779",
+          "name": "柯尼希斯多费尔",
+          "team": "美因茨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922033218_2738.png?v=1.0",
+          "sourceRank": 44,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:196260",
+          "name": "安东·卡德",
+          "team": "奥格斯堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930110059_1477.png?v=1.0",
+          "sourceRank": 45,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:227331",
+          "name": "布朗",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230559_8110.png?v=1.0",
+          "sourceRank": 46,
+          "goals": 3,
+          "apps": 14,
+          "assists": 2
+        },
+        {
+          "id": "zb:297563",
+          "name": "哈努斯",
+          "team": "斯图加特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922043843_145.png?v=1.0",
+          "sourceRank": 47,
+          "goals": 3,
+          "apps": null,
+          "rating": 7.39
+        },
+        {
+          "id": "zb:517195",
+          "name": "埃兹奎尔",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921050231_2974.png?v=1.0",
+          "sourceRank": 48,
+          "goals": 3,
+          "apps": null,
+          "rating": 7.22
+        },
+        {
+          "id": "zb:524969",
+          "name": "米奇·摩尔",
+          "team": "科隆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260928133536_106.png?v=1.0",
+          "sourceRank": 49,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:529748",
+          "name": "戈米",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915063216_2366.png?v=1.0",
+          "sourceRank": 50,
+          "goals": 3,
+          "apps": 14,
+          "assists": 4
+        },
+        {
+          "id": "zb:546234",
+          "name": "马扎",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921055821_6141.png?v=1.0",
+          "sourceRank": 51,
+          "goals": 3,
+          "apps": 13,
+          "assists": 5,
+          "rating": 7.44
+        },
+        {
+          "id": "zb:748592",
+          "name": "科法内",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921055829_5157.png?v=1.0",
+          "sourceRank": 52,
+          "goals": 3,
+          "apps": null
+        },
+        {
+          "id": "zb:8822",
+          "name": "波尔森",
+          "team": "汉堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930091436_99.png?v=1.0",
+          "sourceRank": 53,
+          "goals": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:9007",
+          "name": "卡拉曼",
+          "team": "沙尔克04",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909055321_8642.png?v=1.0",
+          "sourceRank": 54,
+          "goals": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:9883",
+          "name": "奥诺拉",
+          "team": "门兴",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054728_3097.png?v=1.0",
+          "sourceRank": 55,
+          "goals": 2,
+          "apps": 10,
+          "assists": 2
+        },
+        {
+          "id": "zb:54191",
+          "name": "诺伊豪斯",
+          "team": "门兴",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054734_7735.png?v=1.0",
+          "sourceRank": 56,
+          "goals": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:64247",
+          "name": "贝克尔",
+          "team": "美因茨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922034135_951.png?v=1.0",
+          "sourceRank": 57,
+          "goals": 2,
+          "apps": 14,
+          "assists": 4
+        },
+        {
+          "id": "zb:88718",
+          "name": "普勒梅尔",
+          "team": "斯图加特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922044239_8938.png?v=1.0",
+          "sourceRank": 58,
+          "goals": 2,
+          "apps": null
+        },
+        {
+          "id": "zb:89859",
+          "name": "克劳德·毛里斯",
+          "team": "奥格斯堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930105617_1550.png?v=1.0",
+          "sourceRank": 59,
+          "goals": 2,
+          "apps": 10,
+          "assists": 3
+        },
+        {
+          "id": "zb:89904",
+          "name": "奥希什",
+          "team": "沙尔克04",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909055350_5202.png?v=1.0",
+          "sourceRank": 60,
+          "goals": 2,
+          "apps": null
+        }
+      ],
+      "category": "goals",
+      "ok": true,
+      "leagueId": "ger.1",
+      "leagueName": "德甲",
+      "season": "2026",
+      "seasonLabel": "2026-27",
+      "source": "直播吧",
+      "updatedAt": "2026-12-24T14:15:19.304Z"
+    },
+    "assists": {
+      "players": [
+        {
+          "id": "zb:232611",
+          "name": "努萨",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915061943_9610.png?v=1.0",
+          "sourceRank": 23,
+          "goals": 5,
+          "apps": 14,
+          "assists": 8,
+          "rating": 7.79
+        },
+        {
+          "id": "zb:1625",
+          "name": "凯恩",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230532_848.png?v=1.0",
+          "sourceRank": 33,
+          "goals": 4,
+          "apps": 10,
+          "assists": 8,
+          "rating": 7.38
+        },
+        {
+          "id": "zb:110202",
+          "name": "格吕尔",
+          "team": "不莱梅",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922055419_209.png?v=1.0",
+          "sourceRank": 3,
+          "assists": 7,
+          "apps": 12,
+          "rating": 7.24
+        },
+        {
+          "id": "zb:156096",
+          "name": "法比安·里德",
+          "team": "奥格斯堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930110130_8212.png?v=1.0",
+          "sourceRank": 35,
+          "goals": 4,
+          "apps": 14,
+          "assists": 6,
+          "rating": 7.44
+        },
+        {
+          "id": "zb:181981",
+          "name": "格伦拜克",
+          "team": "汉堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930091047_2951.png?v=1.0",
+          "sourceRank": 5,
+          "assists": 5,
+          "apps": 13,
+          "rating": 7.37
+        },
+        {
+          "id": "zb:196298",
+          "name": "格鲁达",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915062055_7235.png?v=1.0",
+          "sourceRank": 6,
+          "assists": 5,
+          "apps": 12,
+          "rating": 7.67
+        },
+        {
+          "id": "zb:546234",
+          "name": "马扎",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921055821_6141.png?v=1.0",
+          "sourceRank": 51,
+          "goals": 3,
+          "apps": 13,
+          "assists": 5,
+          "rating": 7.44
+        },
+        {
+          "id": "zb:136976",
+          "name": "古铁雷斯",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921045942_9846.png?v=1.0",
+          "sourceRank": 9,
+          "assists": 4,
+          "apps": 14
+        },
+        {
+          "id": "zb:146822",
+          "name": "拜尔",
+          "team": "多特蒙德",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909021706_6386.png?v=1.0",
+          "sourceRank": 11,
+          "assists": 4,
+          "apps": 14
+        },
+        {
+          "id": "zb:196128",
+          "name": "比朔夫",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230507_390.png?v=1.0",
+          "sourceRank": 12,
+          "assists": 4,
+          "apps": 13,
+          "rating": 7.3
+        },
+        {
+          "id": "zb:196257",
+          "name": "舍汉特",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054306_2130.png?v=1.0",
+          "sourceRank": 13,
+          "assists": 4,
+          "apps": 11
+        },
+        {
+          "id": "zb:153524",
+          "name": "阿斯拉尼",
+          "team": "霍芬海姆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260925021736_8264.png?v=1.0",
+          "sourceRank": 15,
+          "assists": 4,
+          "apps": 12
+        },
+        {
+          "id": "zb:5966",
+          "name": "阿莱克斯",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921055505_6243.png?v=1.0",
+          "sourceRank": 16,
+          "assists": 4,
+          "apps": 14,
+          "rating": 7.61
+        },
+        {
+          "id": "zb:145301",
+          "name": "佩特科夫",
+          "team": "埃尔沃斯贝格",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930113438_3384.png?v=1.0",
+          "sourceRank": 42,
+          "goals": 3,
+          "apps": 14,
+          "assists": 4,
+          "rating": 7.36
+        },
+        {
+          "id": "zb:529748",
+          "name": "戈米",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915063216_2366.png?v=1.0",
+          "sourceRank": 50,
+          "goals": 3,
+          "apps": 14,
+          "assists": 4
+        },
+        {
+          "id": "zb:64247",
+          "name": "贝克尔",
+          "team": "美因茨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922034135_951.png?v=1.0",
+          "sourceRank": 57,
+          "goals": 2,
+          "apps": 14,
+          "assists": 4
+        },
+        {
+          "id": "zb:9937",
+          "name": "恩昆库",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915063335_8495.png?v=1.0",
+          "sourceRank": 7,
+          "goals": 8,
+          "apps": 12,
+          "assists": 3,
+          "rating": 7.39
+        },
+        {
+          "id": "zb:157497",
+          "name": "奥利塞",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230612_9219.png?v=1.0",
+          "sourceRank": 9,
+          "goals": 7,
+          "apps": 12,
+          "assists": 3,
+          "rating": 8.03
+        },
+        {
+          "id": "zb:782285",
+          "name": "马拉",
+          "team": "科隆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260928131324_6129.png?v=1.0",
+          "sourceRank": 11,
+          "goals": 7,
+          "apps": 13,
+          "assists": 3
+        },
+        {
+          "id": "zb:196179",
+          "name": "乌尊",
+          "team": "法兰克福",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260923174720_5593.png?v=1.0",
+          "sourceRank": 17,
+          "assists": 3,
+          "apps": 11,
+          "rating": 7.34
+        },
+        {
+          "id": "zb:726975",
+          "name": "卡雷察斯",
+          "team": "多特蒙德",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909021736_7213.png?v=1.0",
+          "sourceRank": 20,
+          "assists": 3,
+          "apps": 10
+        },
+        {
+          "id": "zb:7",
+          "name": "基米希",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230450_6981.png?v=1.0",
+          "sourceRank": 21,
+          "assists": 3,
+          "apps": 10,
+          "rating": 7.98
+        },
+        {
+          "id": "zb:114900",
+          "name": "威尔曼",
+          "team": "多特蒙德",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909021811_1326.png?v=1.0",
+          "sourceRank": 23,
+          "assists": 3,
+          "apps": 13,
+          "rating": 7.4
+        },
+        {
+          "id": "zb:54863",
+          "name": "卡西",
+          "team": "美因茨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922033649_3509.png?v=1.0",
+          "sourceRank": 25,
+          "goals": 4,
+          "apps": 13,
+          "assists": 3,
+          "rating": 7.35
+        },
+        {
+          "id": "zb:55463",
+          "name": "戴维斯",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230632_2575.png?v=1.0",
+          "sourceRank": 26,
+          "assists": 3,
+          "apps": 10
+        },
+        {
+          "id": "zb:92195",
+          "name": "林顿·麦纳",
+          "team": "科隆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260928133704_2367.png?v=1.0",
+          "sourceRank": 27,
+          "assists": 3,
+          "apps": 14
+        },
+        {
+          "id": "zb:8312",
+          "name": "格里福",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/sq/20220318153531_8282.png?v=1.0",
+          "sourceRank": 28,
+          "assists": 3,
+          "apps": 12
+        },
+        {
+          "id": "zb:234380",
+          "name": "楚奇",
+          "team": "不莱梅",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922055613_7723.png?v=1.0",
+          "sourceRank": 29,
+          "assists": 3,
+          "apps": 14
+        },
+        {
+          "id": "zb:92162",
+          "name": "索萨",
+          "team": "科隆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260928133345_4995.png?v=1.0",
+          "sourceRank": 30,
+          "assists": 3,
+          "apps": 11,
+          "rating": 7.35
+        },
+        {
+          "id": "zb:627043",
+          "name": "富特克",
+          "team": "埃尔沃斯贝格",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930111814_2533.png?v=1.0",
+          "sourceRank": 31,
+          "goals": 4,
+          "apps": 11,
+          "assists": 3
+        },
+        {
+          "id": "zb:149381",
+          "name": "蒂尔曼",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921050338_7034.png?v=1.0",
+          "sourceRank": 31,
+          "assists": 3,
+          "apps": 13
+        },
+        {
+          "id": "zb:54658",
+          "name": "贝斯特",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054342_4154.png?v=1.0",
+          "sourceRank": 32,
+          "assists": 3,
+          "apps": 13
+        },
+        {
+          "id": "zb:8320",
+          "name": "金特尔",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054428_6764.png?v=1.0",
+          "sourceRank": 33,
+          "assists": 3,
+          "apps": 14,
+          "rating": 7.33
+        },
+        {
+          "id": "zb:8738",
+          "name": "阿米里",
+          "team": "美因茨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922032905_305.png?v=1.0",
+          "sourceRank": 34,
+          "assists": 3,
+          "apps": 14
+        },
+        {
+          "id": "zb:89859",
+          "name": "克劳德·毛里斯",
+          "team": "奥格斯堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930105617_1550.png?v=1.0",
+          "sourceRank": 59,
+          "goals": 2,
+          "apps": 10,
+          "assists": 3
+        },
+        {
+          "id": "zb:7838",
+          "name": "希克",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921050417_8409.png?v=1.0",
+          "sourceRank": 1,
+          "goals": 14,
+          "apps": 13,
+          "assists": 2,
+          "rating": 7.27
+        },
+        {
+          "id": "zb:732967",
+          "name": "埃布努塔利布",
+          "team": "法兰克福",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260923142638_279.png?v=1.0",
+          "sourceRank": 5,
+          "goals": 8,
+          "apps": 14,
+          "assists": 2
+        },
+        {
+          "id": "zb:55547",
+          "name": "伯卡特",
+          "team": "法兰克福",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20261005013949_5944.png?v=1.0",
+          "sourceRank": 12,
+          "goals": 6,
+          "apps": 14,
+          "assists": 2
+        },
+        {
+          "id": "zb:8356",
+          "name": "吉拉西",
+          "team": "多特蒙德",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909021659_6990.png?v=1.0",
+          "sourceRank": 14,
+          "goals": 5,
+          "apps": 12,
+          "assists": 2
+        },
+        {
+          "id": "zb:196109",
+          "name": "克拉滕马赫",
+          "team": "埃尔沃斯贝格",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930111627_4519.png?v=1.0",
+          "sourceRank": 17,
+          "goals": 5,
+          "apps": 14,
+          "assists": 2
+        },
+        {
+          "id": "zb:unknown:661%3AEzechiel%20Banzuzi",
+          "name": "Ezechiel Banzuzi",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/default-avatar.png?v=1.0",
+          "sourceRank": 36,
+          "assists": 2,
+          "apps": 13
+        },
+        {
+          "id": "zb:303431",
+          "name": "乌尔里希",
+          "team": "门兴",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054946_3795.png?v=1.0",
+          "sourceRank": 37,
+          "assists": 2,
+          "apps": 8
+        },
+        {
+          "id": "zb:134373",
+          "name": "佐野海舟",
+          "team": "美因茨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250821234137_4869.png?v=1.0",
+          "sourceRank": 39,
+          "assists": 2,
+          "apps": 13
+        },
+        {
+          "id": "zb:99876",
+          "name": "斯卡利",
+          "team": "门兴",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909055005_7696.png?v=1.0",
+          "sourceRank": 40,
+          "goals": 3,
+          "apps": 14,
+          "assists": 2
+        },
+        {
+          "id": "zb:195991",
+          "name": "佩伊契诺维奇",
+          "team": "斯图加特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922044031_948.png?v=1.0",
+          "sourceRank": 40,
+          "assists": 2,
+          "apps": 13
+        },
+        {
+          "id": "zb:8731",
+          "name": "克拉马里奇",
+          "team": "霍芬海姆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260925022610_2994.png?v=1.0",
+          "sourceRank": 42,
+          "assists": 2,
+          "apps": 14
+        },
+        {
+          "id": "zb:56014",
+          "name": "内森·泰拉",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250820230347_4350.png?v=1.0",
+          "sourceRank": 43,
+          "assists": 2,
+          "apps": 8
+        },
+        {
+          "id": "zb:752229",
+          "name": "卡尔",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230726_6530.png?v=1.0",
+          "sourceRank": 44,
+          "assists": 2,
+          "apps": 13
+        },
+        {
+          "id": "zb:227331",
+          "name": "布朗",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230559_8110.png?v=1.0",
+          "sourceRank": 46,
+          "goals": 3,
+          "apps": 14,
+          "assists": 2
+        },
+        {
+          "id": "zb:54580",
+          "name": "姆韦内",
+          "team": "美因茨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922023627_216.png?v=1.0",
+          "sourceRank": 48,
+          "assists": 2,
+          "apps": 12
+        },
+        {
+          "id": "zb:242723",
+          "name": "宇野禅斗",
+          "team": "门兴",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909055047_1609.png?v=1.0",
+          "sourceRank": 49,
+          "assists": 2,
+          "apps": 10
+        },
+        {
+          "id": "zb:313090",
+          "name": "小贝林厄姆",
+          "team": "多特蒙德",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022048_3501.png?v=1.0",
+          "sourceRank": 50,
+          "assists": 2,
+          "apps": 14
+        },
+        {
+          "id": "zb:103929",
+          "name": "尤拉诺维奇",
+          "team": "柏林联合",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20250821175829_762.png?v=1.0",
+          "sourceRank": 51,
+          "assists": 2,
+          "apps": 3
+        },
+        {
+          "id": "zb:231737",
+          "name": "库尔达",
+          "team": "帕德博恩",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260923195734_9186.png?v=1.0",
+          "sourceRank": 54,
+          "assists": 2,
+          "apps": 12,
+          "rating": 7.3
+        },
+        {
+          "id": "zb:9883",
+          "name": "奥诺拉",
+          "team": "门兴",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054728_3097.png?v=1.0",
+          "sourceRank": 55,
+          "goals": 2,
+          "apps": 10,
+          "assists": 2
+        },
+        {
+          "id": "zb:4780",
+          "name": "库布勒",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/sq/20220318153011_7077.png?v=1.0",
+          "sourceRank": 55,
+          "assists": 2,
+          "apps": 12
+        },
+        {
+          "id": "zb:153251",
+          "name": "恩格哈特",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054329_2775.png?v=1.0",
+          "sourceRank": 56,
+          "assists": 2,
+          "apps": 13
+        },
+        {
+          "id": "zb:4345",
+          "name": "斯希里",
+          "team": "科隆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260928134228_2076.png?v=1.0",
+          "sourceRank": 58,
+          "assists": 2,
+          "apps": 5
+        },
+        {
+          "id": "zb:136915",
+          "name": "施蒂勒",
+          "team": "斯图加特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922043408_7759.png?v=1.0",
+          "sourceRank": 59,
+          "assists": 2,
+          "apps": 11
+        },
+        {
+          "id": "zb:93638",
+          "name": "曹法尔",
+          "team": "霍芬海姆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260925023100_2490.png?v=1.0",
+          "sourceRank": 60,
+          "assists": 2,
+          "apps": 13
+        }
+      ],
+      "category": "assists",
+      "ok": true,
+      "leagueId": "ger.1",
+      "leagueName": "德甲",
+      "season": "2026",
+      "seasonLabel": "2026-27",
+      "source": "直播吧",
+      "updatedAt": "2026-12-24T14:15:19.332Z"
+    },
+    "rating": {
+      "players": [
+        {
+          "id": "zb:157497",
+          "name": "奥利塞",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230612_9219.png?v=1.0",
+          "sourceRank": 9,
+          "goals": 7,
+          "apps": 12,
+          "assists": 3,
+          "rating": 8.03
+        },
+        {
+          "id": "zb:8802",
+          "name": "米特尔施塔特",
+          "team": "斯图加特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922043457_1761.png?v=1.0",
+          "sourceRank": 37,
+          "goals": 3,
+          "apps": 12,
+          "rating": 8.03,
+          "assists": 1
+        },
+        {
+          "id": "zb:7",
+          "name": "基米希",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230450_6981.png?v=1.0",
+          "sourceRank": 21,
+          "assists": 3,
+          "apps": 10,
+          "rating": 7.98,
+          "goals": 1
+        },
+        {
+          "id": "zb:232611",
+          "name": "努萨",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915061943_9610.png?v=1.0",
+          "sourceRank": 23,
+          "goals": 5,
+          "apps": 14,
+          "assists": 8,
+          "rating": 7.79
+        },
+        {
+          "id": "zb:76163",
+          "name": "恩梅查",
+          "team": "多特蒙德",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909022129_1024.png?v=1.0",
+          "sourceRank": 8,
+          "goals": 7,
+          "apps": null,
+          "rating": 7.77
+        },
+        {
+          "id": "zb:103602",
+          "name": "施瓦贝",
+          "team": "科隆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260928131229_7770.png?v=1.0",
+          "sourceRank": 6,
+          "rating": 7.72,
+          "apps": null
+        },
+        {
+          "id": "zb:196298",
+          "name": "格鲁达",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915062055_7235.png?v=1.0",
+          "sourceRank": 6,
+          "assists": 5,
+          "apps": 12,
+          "rating": 7.67,
+          "goals": 1
+        },
+        {
+          "id": "zb:210748",
+          "name": "诺尔",
+          "team": "帕德博恩",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260923195647_3915.png?v=1.0",
+          "sourceRank": 8,
+          "rating": 7.64,
+          "apps": null
+        },
+        {
+          "id": "zb:5966",
+          "name": "阿莱克斯",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921055505_6243.png?v=1.0",
+          "sourceRank": 16,
+          "assists": 4,
+          "apps": 14,
+          "rating": 7.61,
+          "goals": 1
+        },
+        {
+          "id": "zb:100086",
+          "name": "范德沃罗特",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915063149_2576.png?v=1.0",
+          "sourceRank": 10,
+          "rating": 7.6,
+          "apps": null
+        },
+        {
+          "id": "zb:196322",
+          "name": "帕夫洛维奇",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230739_6717.png?v=1.0",
+          "sourceRank": 11,
+          "rating": 7.53,
+          "apps": 12,
+          "goals": 2,
+          "assists": 1
+        },
+        {
+          "id": "zb:66021",
+          "name": "施洛特贝克",
+          "team": "多特蒙德",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909021640_4842.png?v=1.0",
+          "sourceRank": 12,
+          "rating": 7.51,
+          "apps": null,
+          "goals": 1
+        },
+        {
+          "id": "zb:95887",
+          "name": "卡里乌斯",
+          "team": "沙尔克04",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909055124_4156.png?v=1.0",
+          "sourceRank": 13,
+          "rating": 7.47,
+          "apps": null
+        },
+        {
+          "id": "zb:92639",
+          "name": "路易斯·迪亚斯",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230606_5640.png?v=1.0",
+          "sourceRank": 16,
+          "goals": 5,
+          "apps": 10,
+          "rating": 7.47,
+          "assists": 1
+        },
+        {
+          "id": "zb:4278",
+          "name": "塔",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230442_7306.png?v=1.0",
+          "sourceRank": 15,
+          "rating": 7.46,
+          "apps": null
+        },
+        {
+          "id": "zb:156096",
+          "name": "法比安·里德",
+          "team": "奥格斯堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930110130_8212.png?v=1.0",
+          "sourceRank": 35,
+          "goals": 4,
+          "apps": 14,
+          "assists": 6,
+          "rating": 7.44
+        },
+        {
+          "id": "zb:546234",
+          "name": "马扎",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921055821_6141.png?v=1.0",
+          "sourceRank": 51,
+          "goals": 3,
+          "apps": 13,
+          "assists": 5,
+          "rating": 7.44
+        },
+        {
+          "id": "zb:92177",
+          "name": "科贝尔",
+          "team": "多特蒙德",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909021630_3549.png?v=1.0",
+          "sourceRank": 18,
+          "rating": 7.41,
+          "apps": null
+        },
+        {
+          "id": "zb:145753",
+          "name": "菲里希",
+          "team": "斯图加特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922043739_4692.png?v=1.0",
+          "sourceRank": 19,
+          "rating": 7.41,
+          "apps": 13,
+          "goals": 2,
+          "assists": 2
+        },
+        {
+          "id": "zb:114900",
+          "name": "威尔曼",
+          "team": "多特蒙德",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909021811_1326.png?v=1.0",
+          "sourceRank": 23,
+          "assists": 3,
+          "apps": 13,
+          "rating": 7.4
+        },
+        {
+          "id": "zb:8836",
+          "name": "于帕梅卡诺",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230431_3582.png?v=1.0",
+          "sourceRank": 24,
+          "goals": 4,
+          "apps": null,
+          "rating": 7.4
+        },
+        {
+          "id": "zb:189918",
+          "name": "马塔诺维奇",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054445_427.png?v=1.0",
+          "sourceRank": 4,
+          "goals": 8,
+          "apps": 14,
+          "rating": 7.39,
+          "assists": 1
+        },
+        {
+          "id": "zb:9937",
+          "name": "恩昆库",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915063335_8495.png?v=1.0",
+          "sourceRank": 7,
+          "goals": 8,
+          "apps": 12,
+          "assists": 3,
+          "rating": 7.39
+        },
+        {
+          "id": "zb:297563",
+          "name": "哈努斯",
+          "team": "斯图加特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922043843_145.png?v=1.0",
+          "sourceRank": 47,
+          "goals": 3,
+          "apps": 14,
+          "rating": 7.39,
+          "assists": 1
+        },
+        {
+          "id": "zb:1625",
+          "name": "凯恩",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230532_848.png?v=1.0",
+          "sourceRank": 33,
+          "goals": 4,
+          "apps": 10,
+          "assists": 8,
+          "rating": 7.38
+        },
+        {
+          "id": "zb:181981",
+          "name": "格伦拜克",
+          "team": "汉堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930091047_2951.png?v=1.0",
+          "sourceRank": 5,
+          "assists": 5,
+          "apps": 13,
+          "rating": 7.37,
+          "goals": 2
+        },
+        {
+          "id": "zb:55545",
+          "name": "达门",
+          "team": "奥格斯堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930100925_350.png?v=1.0",
+          "sourceRank": 28,
+          "rating": 7.36,
+          "apps": null
+        },
+        {
+          "id": "zb:46905",
+          "name": "金玟哉",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230436_8843.png?v=1.0",
+          "sourceRank": 29,
+          "rating": 7.36,
+          "apps": null
+        },
+        {
+          "id": "zb:145301",
+          "name": "佩特科夫",
+          "team": "埃尔沃斯贝格",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260930113438_3384.png?v=1.0",
+          "sourceRank": 42,
+          "goals": 3,
+          "apps": 14,
+          "assists": 4,
+          "rating": 7.36
+        },
+        {
+          "id": "zb:54863",
+          "name": "卡西",
+          "team": "美因茨",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922033649_3509.png?v=1.0",
+          "sourceRank": 25,
+          "goals": 4,
+          "apps": 13,
+          "assists": 3,
+          "rating": 7.35
+        },
+        {
+          "id": "zb:92162",
+          "name": "索萨",
+          "team": "科隆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260928133345_4995.png?v=1.0",
+          "sourceRank": 30,
+          "assists": 3,
+          "apps": 11,
+          "rating": 7.35
+        },
+        {
+          "id": "zb:64218",
+          "name": "沙博特",
+          "team": "斯图加特",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922044742_8552.png?v=1.0",
+          "sourceRank": 31,
+          "rating": 7.35,
+          "apps": null,
+          "goals": 1
+        },
+        {
+          "id": "zb:196179",
+          "name": "乌尊",
+          "team": "法兰克福",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260923174720_5593.png?v=1.0",
+          "sourceRank": 17,
+          "assists": 3,
+          "apps": 11,
+          "rating": 7.34,
+          "goals": 2
+        },
+        {
+          "id": "zb:8320",
+          "name": "金特尔",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054428_6764.png?v=1.0",
+          "sourceRank": 33,
+          "assists": 3,
+          "apps": 14,
+          "rating": 7.33
+        },
+        {
+          "id": "zb:70624",
+          "name": "卢克巴",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915063055_7103.png?v=1.0",
+          "sourceRank": 35,
+          "rating": 7.31,
+          "apps": null
+        },
+        {
+          "id": "zb:103661",
+          "name": "奥拜马尔",
+          "team": "帕德博恩",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260923200114_6043.png?v=1.0",
+          "sourceRank": 36,
+          "rating": 7.31,
+          "apps": null,
+          "goals": 1
+        },
+        {
+          "id": "zb:196128",
+          "name": "比朔夫",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230507_390.png?v=1.0",
+          "sourceRank": 12,
+          "assists": 4,
+          "apps": 13,
+          "rating": 7.3
+        },
+        {
+          "id": "zb:60458",
+          "name": "皮佩尔",
+          "team": "不莱梅",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922053653_7871.png?v=1.0",
+          "sourceRank": 39,
+          "rating": 7.3,
+          "apps": null
+        },
+        {
+          "id": "zb:231737",
+          "name": "库尔达",
+          "team": "帕德博恩",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260923195734_9186.png?v=1.0",
+          "sourceRank": 54,
+          "assists": 2,
+          "apps": 12,
+          "rating": 7.3
+        },
+        {
+          "id": "zb:210982",
+          "name": "乌尔比希",
+          "team": "拜仁慕尼黑",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260908230719_6226.png?v=1.0",
+          "sourceRank": 40,
+          "rating": 7.29,
+          "apps": null
+        },
+        {
+          "id": "zb:9009",
+          "name": "菲尔克鲁格",
+          "team": "不莱梅",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922054825_9180.png?v=1.0",
+          "sourceRank": 2,
+          "goals": 11,
+          "apps": 14,
+          "rating": 7.28,
+          "assists": 1
+        },
+        {
+          "id": "zb:7838",
+          "name": "希克",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921050417_8409.png?v=1.0",
+          "sourceRank": 1,
+          "goals": 14,
+          "apps": 13,
+          "assists": 2,
+          "rating": 7.27
+        },
+        {
+          "id": "zb:628057",
+          "name": "铃木唯人",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054324_1482.png?v=1.0",
+          "sourceRank": 10,
+          "goals": 7,
+          "apps": null,
+          "rating": 7.27
+        },
+        {
+          "id": "zb:4787",
+          "name": "林哈特",
+          "team": "弗赖堡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260909054239_8648.png?v=1.0",
+          "sourceRank": 43,
+          "rating": 7.27,
+          "apps": null
+        },
+        {
+          "id": "zb:8837",
+          "name": "奥尔班",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260925012302_4681.png?v=1.0",
+          "sourceRank": 45,
+          "rating": 7.26,
+          "apps": null,
+          "goals": 1
+        },
+        {
+          "id": "zb:110202",
+          "name": "格吕尔",
+          "team": "不莱梅",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922055419_209.png?v=1.0",
+          "sourceRank": 3,
+          "assists": 7,
+          "apps": 12,
+          "rating": 7.24,
+          "goals": 2
+        },
+        {
+          "id": "zb:88842",
+          "name": "比尔特",
+          "team": "科隆",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260928131449_9004.png?v=1.0",
+          "sourceRank": 27,
+          "goals": 4,
+          "apps": null,
+          "rating": 7.22
+        },
+        {
+          "id": "zb:115347",
+          "name": "劳姆",
+          "team": "RB莱比锡",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260915063047_8132.png?v=1.0",
+          "sourceRank": 47,
+          "rating": 7.22,
+          "apps": 12,
+          "goals": 1,
+          "assists": 1
+        },
+        {
+          "id": "zb:517195",
+          "name": "埃兹奎尔",
+          "team": "勒沃库森",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260921050231_2974.png?v=1.0",
+          "sourceRank": 48,
+          "goals": 3,
+          "apps": null,
+          "rating": 7.22
+        },
+        {
+          "id": "zb:146728",
+          "name": "卡尔·海因",
+          "team": "不莱梅",
+          "photo": "https://tu.duoduocdn.com/avatar/players/zbb/20260922053126_6223.png?v=1.0",
+          "sourceRank": 48,
+          "rating": 7.22,
+          "apps": 14,
+          "assists": 1
+        }
+      ],
+      "category": "rating",
+      "ok": true,
+      "leagueId": "ger.1",
+      "leagueName": "德甲",
+      "season": "2026",
+      "seasonLabel": "2026-27",
+      "source": "直播吧",
+      "updatedAt": "2026-12-24T14:15:19.298Z"
+    }
+  },
+  "standings": {
+    "rows": [
+      {
+        "id": "zb:320",
+        "rank": 1,
+        "team": "勒沃库森",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_leiwokusen_816343.png",
+        "played": 14,
+        "win": 10,
+        "draw": 1,
+        "loss": 3,
+        "gf": 36,
+        "ga": 20,
+        "gd": 16,
+        "points": 31,
+        "zone": "z-cl"
+      },
+      {
+        "id": "zb:310",
+        "rank": 2,
+        "team": "弗赖堡",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fulaibao_956907.png",
+        "played": 14,
+        "win": 9,
+        "draw": 3,
+        "loss": 2,
+        "gf": 30,
+        "ga": 15,
+        "gd": 15,
+        "points": 30,
+        "zone": "z-cl"
+      },
+      {
+        "id": "zb:223",
+        "rank": 3,
+        "team": "多特蒙德",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duotemengde_328473.png",
+        "played": 14,
+        "win": 9,
+        "draw": 3,
+        "loss": 2,
+        "gf": 23,
+        "ga": 13,
+        "gd": 10,
+        "points": 30,
+        "zone": "z-cl"
+      },
+      {
+        "id": "zb:222",
+        "rank": 4,
+        "team": "拜仁慕尼黑",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bairenmunihei_761216.png",
+        "played": 14,
+        "win": 8,
+        "draw": 5,
+        "loss": 1,
+        "gf": 34,
+        "ga": 13,
+        "gd": 21,
+        "points": 29,
+        "zone": "z-cl"
+      },
+      {
+        "id": "zb:661",
+        "rank": 5,
+        "team": "RB莱比锡",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_RBlaibixi_970833.png",
+        "played": 14,
+        "win": 8,
+        "draw": 1,
+        "loss": 5,
+        "gf": 38,
+        "ga": 23,
+        "gd": 15,
+        "points": 25,
+        "zone": "z-el"
+      },
+      {
+        "id": "zb:665",
+        "rank": 6,
+        "team": "奥格斯堡",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aogesibao_856854.png",
+        "played": 14,
+        "win": 6,
+        "draw": 3,
+        "loss": 5,
+        "gf": 34,
+        "ga": 27,
+        "gd": 7,
+        "points": 21,
+        "zone": "z-el"
+      },
+      {
+        "id": "zb:16810",
+        "rank": 7,
+        "team": "埃尔沃斯贝格",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aifusibao_902185.png",
+        "played": 14,
+        "win": 6,
+        "draw": 2,
+        "loss": 6,
+        "gf": 27,
+        "ga": 28,
+        "gd": -1,
+        "points": 20,
+        "zone": ""
+      },
+      {
+        "id": "zb:583",
+        "rank": 8,
+        "team": "法兰克福",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_falankefu_011753.png",
+        "played": 14,
+        "win": 5,
+        "draw": 5,
+        "loss": 4,
+        "gf": 23,
+        "ga": 29,
+        "gd": -6,
+        "points": 20,
+        "zone": ""
+      },
+      {
+        "id": "zb:346",
+        "rank": 9,
+        "team": "不莱梅",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yundabulaimei_916687.png",
+        "played": 14,
+        "win": 5,
+        "draw": 4,
+        "loss": 5,
+        "gf": 25,
+        "ga": 25,
+        "gd": 0,
+        "points": 19,
+        "zone": ""
+      },
+      {
+        "id": "zb:662",
+        "rank": 10,
+        "team": "霍芬海姆",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huofenhaimu_744232.png",
+        "played": 14,
+        "win": 6,
+        "draw": 1,
+        "loss": 7,
+        "gf": 25,
+        "ga": 25,
+        "gd": 0,
+        "points": 19,
+        "zone": ""
+      },
+      {
+        "id": "zb:584",
+        "rank": 11,
+        "team": "科隆",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kelong_269879.png",
+        "played": 14,
+        "win": 4,
+        "draw": 5,
+        "loss": 5,
+        "gf": 22,
+        "ga": 20,
+        "gd": 2,
+        "points": 17,
+        "zone": ""
+      },
+      {
+        "id": "zb:326",
+        "rank": 12,
+        "team": "美因茨",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_meiyinci_300669.png",
+        "played": 14,
+        "win": 5,
+        "draw": 2,
+        "loss": 7,
+        "gf": 27,
+        "ga": 30,
+        "gd": -3,
+        "points": 17,
+        "zone": ""
+      },
+      {
+        "id": "zb:335",
+        "rank": 13,
+        "team": "斯图加特",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_situjiate_283351.png",
+        "played": 14,
+        "win": 5,
+        "draw": 2,
+        "loss": 7,
+        "gf": 22,
+        "ga": 25,
+        "gd": -3,
+        "points": 17,
+        "zone": ""
+      },
+      {
+        "id": "zb:664",
+        "rank": 14,
+        "team": "汉堡",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hanbao_558446.png",
+        "played": 14,
+        "win": 5,
+        "draw": 2,
+        "loss": 7,
+        "gf": 14,
+        "ga": 29,
+        "gd": -15,
+        "points": 17,
+        "zone": ""
+      },
+      {
+        "id": "zb:588",
+        "rank": 15,
+        "team": "帕德博恩",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_padeboen_964471.png",
+        "played": 14,
+        "win": 3,
+        "draw": 4,
+        "loss": 7,
+        "gf": 19,
+        "ga": 24,
+        "gd": -5,
+        "points": 13,
+        "zone": ""
+      },
+      {
+        "id": "zb:582",
+        "rank": 16,
+        "team": "沙尔克04",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_shaerke04_867461.png",
+        "played": 14,
+        "win": 3,
+        "draw": 4,
+        "loss": 7,
+        "gf": 11,
+        "ga": 22,
+        "gd": -11,
+        "points": 13,
+        "zone": ""
+      },
+      {
+        "id": "zb:299",
+        "rank": 17,
+        "team": "柏林联合",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bolinlianhe_498148.png",
+        "played": 14,
+        "win": 1,
+        "draw": 4,
+        "loss": 9,
+        "gf": 12,
+        "ga": 37,
+        "gd": -25,
+        "points": 7,
+        "zone": "z-re"
+      },
+      {
+        "id": "zb:585",
+        "rank": 18,
+        "team": "门兴",
+        "badge": "https://duihui.duoduocdn.com/zuqiu/zq_menxinggeladebahe_580638.png",
+        "played": 14,
+        "win": 1,
+        "draw": 3,
+        "loss": 10,
+        "gf": 19,
+        "ga": 36,
+        "gd": -17,
+        "points": 6,
+        "zone": "z-re"
+      }
+    ],
+    "zoneLabels": {
+      "z-cl": "欧冠区",
+      "z-el": "欧联区",
+      "z-re": "降级区"
+    },
+    "ok": true,
+    "leagueId": "ger.1",
+    "leagueName": "德甲",
+    "season": "2026",
+    "seasonLabel": "2026-27",
+    "source": "直播吧",
+    "updatedAt": "2026-12-24T14:15:19.283Z"
+  },
+  "matches": {
+    "events": [
+      {
+        "id": "zb:2076852",
+        "leagueId": "ger.1",
+        "date": "2026-12-04T19:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:222",
+          "name": "拜仁慕尼黑",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bairenmunihei_761216.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:588",
+          "name": "帕德博恩",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_padeboen_964471.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2076853",
+        "leagueId": "ger.1",
+        "date": "2026-12-05T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:661",
+          "name": "RB莱比锡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_RBlaibixi_970833.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:326",
+          "name": "美因茨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_meiyinci_300669.png",
+          "score": 3
+        }
+      },
+      {
+        "id": "zb:2076854",
+        "leagueId": "ger.1",
+        "date": "2026-12-05T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:320",
+          "name": "勒沃库森",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_leiwokusen_816343.png",
+          "score": 3
+        },
+        "away": {
+          "id": "zb:585",
+          "name": "门兴",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_menxinggeladebahe_580638.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2076855",
+        "leagueId": "ger.1",
+        "date": "2026-12-05T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:310",
+          "name": "弗赖堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fulaibao_956907.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:662",
+          "name": "霍芬海姆",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huofenhaimu_744232.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2076857",
+        "leagueId": "ger.1",
+        "date": "2026-12-05T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:665",
+          "name": "奥格斯堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aogesibao_582395.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:584",
+          "name": "科隆",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kelong_269879.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2076858",
+        "leagueId": "ger.1",
+        "date": "2026-12-05T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:299",
+          "name": "柏林联合",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bolinlianhe_498148.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:664",
+          "name": "汉堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hanbao_558446.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2076856",
+        "leagueId": "ger.1",
+        "date": "2026-12-05T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:583",
+          "name": "法兰克福",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_falankefu_011753.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:346",
+          "name": "不莱梅",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yundabulaimei_916687.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2076859",
+        "leagueId": "ger.1",
+        "date": "2026-12-06T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:582",
+          "name": "沙尔克04",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_shaerke04_867461.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:223",
+          "name": "多特蒙德",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duotemengde_328473.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2076860",
+        "leagueId": "ger.1",
+        "date": "2026-12-06T16:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:16810",
+          "name": "埃尔沃斯贝格",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aifusibao_902185.png",
+          "score": 5
+        },
+        "away": {
+          "id": "zb:335",
+          "name": "斯图加特",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_situjiate_283351.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2076865",
+        "leagueId": "ger.1",
+        "date": "2026-12-11T19:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:664",
+          "name": "汉堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hanbao_558446.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:582",
+          "name": "沙尔克04",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_shaerke04_867461.png",
+          "score": 3
+        }
+      },
+      {
+        "id": "zb:2076861",
+        "leagueId": "ger.1",
+        "date": "2026-12-12T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:223",
+          "name": "多特蒙德",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duotemengde_328473.png",
+          "score": 4
+        },
+        "away": {
+          "id": "zb:665",
+          "name": "奥格斯堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aogesibao_582395.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2076862",
+        "leagueId": "ger.1",
+        "date": "2026-12-12T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:335",
+          "name": "斯图加特",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_situjiate_283351.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:299",
+          "name": "柏林联合",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bolinlianhe_498148.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2076866",
+        "leagueId": "ger.1",
+        "date": "2026-12-12T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:584",
+          "name": "科隆",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kelong_269879.png",
+          "score": 4
+        },
+        "away": {
+          "id": "zb:661",
+          "name": "RB莱比锡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_RBlaibixi_970833.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2076868",
+        "leagueId": "ger.1",
+        "date": "2026-12-12T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:588",
+          "name": "帕德博恩",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_padeboen_964471.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:16810",
+          "name": "埃尔沃斯贝格",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aifusibao_902185.png",
+          "score": 4
+        }
+      },
+      {
+        "id": "zb:2076870",
+        "leagueId": "ger.1",
+        "date": "2026-12-12T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:585",
+          "name": "门兴",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_menxinggeladebahe_580638.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:583",
+          "name": "法兰克福",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_falankefu_011753.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2076863",
+        "leagueId": "ger.1",
+        "date": "2026-12-13T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:326",
+          "name": "美因茨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_meiyinci_300669.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:310",
+          "name": "弗赖堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fulaibao_956907.png",
+          "score": 4
+        }
+      },
+      {
+        "id": "zb:2076869",
+        "leagueId": "ger.1",
+        "date": "2026-12-13T16:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:662",
+          "name": "霍芬海姆",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huofenhaimu_744232.png",
+          "score": 3
+        },
+        "away": {
+          "id": "zb:222",
+          "name": "拜仁慕尼黑",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bairenmunihei_761216.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2076867",
+        "leagueId": "ger.1",
+        "date": "2026-12-13T18:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:346",
+          "name": "不莱梅",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yundabulaimei_916687.png",
+          "score": 0
+        },
+        "away": {
+          "id": "zb:320",
+          "name": "勒沃库森",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_leiwokusen_816343.png",
+          "score": 3
+        }
+      },
+      {
+        "id": "zb:2076871",
+        "leagueId": "ger.1",
+        "date": "2026-12-18T19:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:222",
+          "name": "拜仁慕尼黑",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bairenmunihei_761216.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:346",
+          "name": "不莱梅",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yundabulaimei_916687.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2076873",
+        "leagueId": "ger.1",
+        "date": "2026-12-19T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:320",
+          "name": "勒沃库森",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_leiwokusen_816343.png",
+          "score": 4
+        },
+        "away": {
+          "id": "zb:583",
+          "name": "法兰克福",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_falankefu_011753.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2076875",
+        "leagueId": "ger.1",
+        "date": "2026-12-19T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:665",
+          "name": "奥格斯堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aogesibao_687529.png",
+          "score": 3
+        },
+        "away": {
+          "id": "zb:588",
+          "name": "帕德博恩",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_padeboen_964471.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2076878",
+        "leagueId": "ger.1",
+        "date": "2026-12-19T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:16810",
+          "name": "埃尔沃斯贝格",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aifusibao_902185.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:664",
+          "name": "汉堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hanbao_558446.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2076879",
+        "leagueId": "ger.1",
+        "date": "2026-12-19T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:326",
+          "name": "美因茨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_meiyinci_300669.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:584",
+          "name": "科隆",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kelong_269879.png",
+          "score": 2
+        }
+      },
+      {
+        "id": "zb:2076872",
+        "leagueId": "ger.1",
+        "date": "2026-12-19T17:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:661",
+          "name": "RB莱比锡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_RBlaibixi_970833.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:223",
+          "name": "多特蒙德",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duotemengde_328473.png",
+          "score": 0
+        }
+      },
+      {
+        "id": "zb:2076874",
+        "leagueId": "ger.1",
+        "date": "2026-12-20T14:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:310",
+          "name": "弗赖堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fulaibao_956907.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:335",
+          "name": "斯图加特",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_situjiate_283351.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2076876",
+        "leagueId": "ger.1",
+        "date": "2026-12-20T16:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:299",
+          "name": "柏林联合",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bolinlianhe_498148.png",
+          "score": 1
+        },
+        "away": {
+          "id": "zb:662",
+          "name": "霍芬海姆",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huofenhaimu_744232.png",
+          "score": 5
+        }
+      },
+      {
+        "id": "zb:2076877",
+        "leagueId": "ger.1",
+        "date": "2026-12-20T18:30:00.000Z",
+        "state": "post",
+        "completed": true,
+        "status": "",
+        "home": {
+          "id": "zb:582",
+          "name": "沙尔克04",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_shaerke04_867461.png",
+          "score": 2
+        },
+        "away": {
+          "id": "zb:585",
+          "name": "门兴",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_menxinggeladebahe_580638.png",
+          "score": 1
+        }
+      },
+      {
+        "id": "zb:2076880",
+        "leagueId": "ger.1",
+        "date": "2027-01-08T19:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:223",
+          "name": "多特蒙德",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duotemengde_328473.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:326",
+          "name": "美因茨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_meiyinci_300669.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076881",
+        "leagueId": "ger.1",
+        "date": "2027-01-09T14:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:335",
+          "name": "斯图加特",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_situjiate_283351.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:665",
+          "name": "奥格斯堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aogesibao_856854.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076882",
+        "leagueId": "ger.1",
+        "date": "2027-01-09T14:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:662",
+          "name": "霍芬海姆",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huofenhaimu_744232.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:16810",
+          "name": "埃尔沃斯贝格",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aifusibao_902185.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076883",
+        "leagueId": "ger.1",
+        "date": "2027-01-09T14:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:583",
+          "name": "法兰克福",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_falankefu_011753.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:582",
+          "name": "沙尔克04",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_shaerke04_867461.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076886",
+        "leagueId": "ger.1",
+        "date": "2027-01-09T14:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:584",
+          "name": "科隆",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kelong_269879.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:310",
+          "name": "弗赖堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fulaibao_956907.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076888",
+        "leagueId": "ger.1",
+        "date": "2027-01-09T14:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:588",
+          "name": "帕德博恩",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_padeboen_964471.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:661",
+          "name": "RB莱比锡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_RBlaibixi_970833.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076884",
+        "leagueId": "ger.1",
+        "date": "2027-01-09T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:585",
+          "name": "门兴",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_menxinggeladebahe_580638.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:222",
+          "name": "拜仁慕尼黑",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bairenmunihei_761216.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076887",
+        "leagueId": "ger.1",
+        "date": "2027-01-10T14:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:346",
+          "name": "不莱梅",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yundabulaimei_916687.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:299",
+          "name": "柏林联合",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bolinlianhe_498148.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076885",
+        "leagueId": "ger.1",
+        "date": "2027-01-10T16:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:664",
+          "name": "汉堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hanbao_558446.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:320",
+          "name": "勒沃库森",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_leiwokusen_816343.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076890",
+        "leagueId": "ger.1",
+        "date": "2027-01-12T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:661",
+          "name": "RB莱比锡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_RBlaibixi_970833.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:335",
+          "name": "斯图加特",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_situjiate_283351.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076892",
+        "leagueId": "ger.1",
+        "date": "2027-01-12T19:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:665",
+          "name": "奥格斯堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aogesibao_856854.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:585",
+          "name": "门兴",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_menxinggeladebahe_580638.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076893",
+        "leagueId": "ger.1",
+        "date": "2027-01-12T19:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:326",
+          "name": "美因茨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_meiyinci_300669.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:662",
+          "name": "霍芬海姆",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huofenhaimu_744232.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076895",
+        "leagueId": "ger.1",
+        "date": "2027-01-12T19:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:584",
+          "name": "科隆",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kelong_269879.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:223",
+          "name": "多特蒙德",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duotemengde_328473.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076897",
+        "leagueId": "ger.1",
+        "date": "2027-01-13T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:16810",
+          "name": "埃尔沃斯贝格",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aifusibao_902185.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:583",
+          "name": "法兰克福",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_falankefu_011753.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076889",
+        "leagueId": "ger.1",
+        "date": "2027-01-13T19:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:222",
+          "name": "拜仁慕尼黑",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bairenmunihei_761216.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:320",
+          "name": "勒沃库森",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_leiwokusen_816343.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076891",
+        "leagueId": "ger.1",
+        "date": "2027-01-13T19:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:310",
+          "name": "弗赖堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fulaibao_956907.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:664",
+          "name": "汉堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hanbao_558446.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076894",
+        "leagueId": "ger.1",
+        "date": "2027-01-13T19:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:299",
+          "name": "柏林联合",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bolinlianhe_498148.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:588",
+          "name": "帕德博恩",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_padeboen_964471.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076896",
+        "leagueId": "ger.1",
+        "date": "2027-01-14T19:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:582",
+          "name": "沙尔克04",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_shaerke04_867461.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:346",
+          "name": "不莱梅",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yundabulaimei_916687.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076899",
+        "leagueId": "ger.1",
+        "date": "2027-01-15T19:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:335",
+          "name": "斯图加特",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_situjiate_283351.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:326",
+          "name": "美因茨",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_meiyinci_300669.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076898",
+        "leagueId": "ger.1",
+        "date": "2027-01-16T14:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:223",
+          "name": "多特蒙德",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_duotemengde_328473.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:310",
+          "name": "弗赖堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_fulaibao_956907.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076900",
+        "leagueId": "ger.1",
+        "date": "2027-01-16T14:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:662",
+          "name": "霍芬海姆",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_huofenhaimu_744232.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:661",
+          "name": "RB莱比锡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_RBlaibixi_970833.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076903",
+        "leagueId": "ger.1",
+        "date": "2027-01-16T14:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:585",
+          "name": "门兴",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_menxinggeladebahe_580638.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:299",
+          "name": "柏林联合",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bolinlianhe_498148.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076904",
+        "leagueId": "ger.1",
+        "date": "2027-01-16T14:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:664",
+          "name": "汉堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_hanbao_558446.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:665",
+          "name": "奥格斯堡",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aogesibao_856854.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076906",
+        "leagueId": "ger.1",
+        "date": "2027-01-16T14:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:588",
+          "name": "帕德博恩",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_padeboen_964471.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:584",
+          "name": "科隆",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_kelong_269879.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076902",
+        "leagueId": "ger.1",
+        "date": "2027-01-16T17:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:583",
+          "name": "法兰克福",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_falankefu_011753.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:222",
+          "name": "拜仁慕尼黑",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_bairenmunihei_761216.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076905",
+        "leagueId": "ger.1",
+        "date": "2027-01-17T14:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:346",
+          "name": "不莱梅",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_yundabulaimei_916687.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:16810",
+          "name": "埃尔沃斯贝格",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_aifusibao_902185.png",
+          "score": null
+        }
+      },
+      {
+        "id": "zb:2076901",
+        "leagueId": "ger.1",
+        "date": "2027-01-17T16:30:00.000Z",
+        "state": "pre",
+        "completed": false,
+        "status": "",
+        "home": {
+          "id": "zb:320",
+          "name": "勒沃库森",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_leiwokusen_816343.png",
+          "score": null
+        },
+        "away": {
+          "id": "zb:582",
+          "name": "沙尔克04",
+          "badge": "https://duihui.duoduocdn.com/zuqiu/zq_shaerke04_867461.png",
+          "score": null
+        }
+      }
+    ],
+    "fullSeason": false,
+    "ok": true,
+    "leagueId": "ger.1",
+    "leagueName": "德甲",
+    "season": "2026",
+    "seasonLabel": "2026-27",
+    "source": "直播吧",
+    "updatedAt": "2026-12-24T14:15:19.186Z",
+    "coverageFrom": "2026-11-30",
+    "coverageTo": "2027-01-17",
+    "center": "2026-12-24"
+  }
+}
